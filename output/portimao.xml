@@ -5,60 +5,6 @@
         <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/radioportimao.png"/>
     </channel>
 
-    <programme start="20261128000000 +0000" stop="20261128010000 +0000" channel="radioportimao">
-        <title lang="pt">CASSETRO IN THE MIX</title>
-    </programme>
-    <programme start="20261128010000 +0000" stop="20261128050000 +0000" channel="radioportimao">
-        <title lang="pt">PLAYLIST POP E OLD POP</title>
-    </programme>
-    <programme start="20261128050000 +0000" stop="20261128080000 +0000" channel="radioportimao">
-        <title lang="pt">MÚSICA NO CORAÇÃO</title>
-    </programme>
-    <programme start="20261128080000 +0000" stop="20261128083000 +0000" channel="radioportimao">
-        <title lang="pt">NOTÍCIAS</title>
-    </programme>
-    <programme start="20261128083000 +0000" stop="20261128100000 +0000" channel="radioportimao">
-        <title lang="pt">PRAZERES INTERROMPIDOS</title>
-    </programme>
-    <programme start="20261128100000 +0000" stop="20261128120600 +0000" channel="radioportimao">
-        <title lang="pt">CLUBE MHz</title>
-    </programme>
-    <programme start="20261128120600 +0000" stop="20261128121500 +0000" channel="radioportimao">
-        <title lang="pt">REFLEXÕES</title>
-    </programme>
-    <programme start="20261128121500 +0000" stop="20261128124000 +0000" channel="radioportimao">
-        <title lang="pt">OS DIAS DA HISTÓRIA</title>
-    </programme>
-    <programme start="20261128124000 +0000" stop="20261128140000 +0000" channel="radioportimao">
-        <title lang="pt">AS CRÓNICAS DA ISABEL</title>
-    </programme>
-    <programme start="20261128140000 +0000" stop="20261128150000 +0000" channel="radioportimao">
-        <title lang="pt">NOTÍCIAS</title>
-    </programme>
-    <programme start="20261128150000 +0000" stop="20261128170000 +0000" channel="radioportimao">
-        <title lang="pt">AB PLAY</title>
-    </programme>
-    <programme start="20261128170000 +0000" stop="20261128180000 +0000" channel="radioportimao">
-        <title lang="pt">HORA DO BRASIL</title>
-    </programme>
-    <programme start="20261128180000 +0000" stop="20261128190000 +0000" channel="radioportimao">
-        <title lang="pt">TOP 10 KIZOMBA</title>
-    </programme>
-    <programme start="20261128190000 +0000" stop="20261128191000 +0000" channel="radioportimao">
-        <title lang="pt">NOTÍCIAS</title>
-    </programme>
-    <programme start="20261128191000 +0000" stop="20261128200000 +0000" channel="radioportimao">
-        <title lang="pt">ANOS 80/90</title>
-    </programme>
-    <programme start="20261128200000 +0000" stop="20261128210000 +0000" channel="radioportimao">
-        <title lang="pt">UM CERTO ORIENTE</title>
-    </programme>
-    <programme start="20261128210000 +0000" stop="20261128230000 +0000" channel="radioportimao">
-        <title lang="pt">CONVERSAS À MESA / ESPAÇO CULTURAL</title>
-    </programme>
-    <programme start="20261128230000 +0000" stop="20261129000000 +0000" channel="radioportimao">
-        <title lang="pt">A QUEDA DOS ANJOS</title>
-    </programme>
     <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="radioportimao">
         <title lang="pt">DJ ULISSE DAPA</title>
     </programme>
@@ -69,7 +15,7 @@
         <title lang="pt">DELAY</title>
     </programme>
     <programme start="20261129080000 +0000" stop="20261129090000 +0000" channel="radioportimao">
-        <title lang="pt">NOTÍCIAS</title>
+        <title lang="pt">NOTICIAS</title>
     </programme>
     <programme start="20261129090000 +0000" stop="20261129120600 +0000" channel="radioportimao">
         <title lang="pt">OS REIS DO ROCK</title>
@@ -87,7 +33,7 @@
         <title lang="pt">POP NACIONAL</title>
     </programme>
     <programme start="20261129140000 +0000" stop="20261129150000 +0000" channel="radioportimao">
-        <title lang="pt">NOTÍCIAS</title>
+        <title lang="pt">NOTICIAS</title>
     </programme>
     <programme start="20261129150000 +0000" stop="20261129161500 +0000" channel="radioportimao">
         <title lang="pt">PURO EXTENSO</title>
@@ -101,23 +47,44 @@
     <programme start="20261129180000 +0000" stop="20261129190000 +0000" channel="radioportimao">
         <title lang="pt">PISTA DE DANÇA KIZOMBA</title>
     </programme>
-    <programme start="20261129190000 +0000" stop="20261129200000 +0000" channel="radioportimao">
-        <title lang="pt">NOTÍCIAS / ANOS 80/90</title>
+    <programme start="20261129190000 +0000" stop="20261130190000 +0000" channel="radioportimao">
+        <title lang="pt">NOTICIAS</title>
     </programme>
-    <programme start="20261129200000 +0000" stop="20261130000000 +0000" channel="radioportimao">
-        <title lang="pt">LUSITANIA EXPRESSO</title>
+    <programme start="20261129190000 +0000" stop="20261130000000 +0000" channel="radioportimao">
+        <title lang="pt">ANOS 80/90</title>
     </programme>
     <programme start="20261130000000 +0000" stop="20261130050000 +0000" channel="radioportimao">
         <title lang="pt">PLAYLIST OLP POP</title>
     </programme>
     <programme start="20261130050000 +0000" stop="20261130080000 +0000" channel="radioportimao">
-        <title lang="pt">MÚSICA NO CORAÇÃO</title>
+        <title lang="pt">MUSICA NO CORAÇÃO</title>
     </programme>
     <programme start="20261130080000 +0000" stop="20261130083000 +0000" channel="radioportimao">
         <title lang="pt">INFORMAÇÃO</title>
     </programme>
-    <programme start="20261130100000 +0000" stop="20261130123000 +0000" channel="radioportimao">
+    <programme start="20261130083000 +0000" stop="20261130100000 +0000" channel="radioportimao">
+        <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
+    </programme>
+    <programme start="20261130100000 +0000" stop="20261130103000 +0000" channel="radioportimao">
         <title lang="pt">CAFÉ & COMPANHIA</title>
+    </programme>
+    <programme start="20261130103000 +0000" stop="20261201103000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261130103000 +0000" stop="20261130103500 +0000" channel="radioportimao">
+        <title lang="pt">UMA MÚSICA PARA A MESA DO CANTO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261130103500 +0000" stop="20261130104000 +0000" channel="radioportimao">
+        <title lang="pt">ALMANAQUE</title>
+    </programme>
+    <programme start="20261130104000 +0000" stop="20261130113000 +0000" channel="radioportimao">
+        <title lang="pt">DESTAQUES DA IMPRENSA REGIONAL (5ª FEIRA)</title>
+    </programme>
+    <programme start="20261130113000 +0000" stop="20261201113000 +0000" channel="radioportimao">
+        <title lang="pt">CELEBRIDADES INTERNACIONAIS (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261130113000 +0000" stop="20261130123000 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÕES DE FÁBIO FERNANDES (5ª FEIRA)</title>
     </programme>
     <programme start="20261130123000 +0000" stop="20261130130000 +0000" channel="radioportimao">
         <title lang="pt">PARODIANTES DE LISBOA</title>
@@ -125,14 +92,35 @@
     <programme start="20261130130000 +0000" stop="20261130140000 +0000" channel="radioportimao">
         <title lang="pt">INTERVALO</title>
     </programme>
+    <programme start="20261130140000 +0000" stop="20261201140000 +0000" channel="radioportimao">
+        <title lang="pt">INFORMAÇÃO</title>
+    </programme>
+    <programme start="20261130140000 +0000" stop="20261201140000 +0000" channel="radioportimao">
+        <title lang="pt">100 PALAVRAS – GRATO (</title>
+    </programme>
+    <programme start="20261130140000 +0000" stop="20261201140000 +0000" channel="radioportimao">
+        <title lang="pt">ENTRE NOTAS DE MÚSICA (3ª, 5ª E 6ª FEIRA)</title>
+    </programme>
     <programme start="20261130140000 +0000" stop="20261130150000 +0000" channel="radioportimao">
-        <title lang="pt">INFORMAÇÃO / ESPAÇO REGIONAL</title>
+        <title lang="pt">PROGRAMA KARRANCA (4ª FEIRA)</title>
     </programme>
-    <programme start="20261130150000 +0000" stop="20261130170000 +0000" channel="radioportimao">
-        <title lang="pt">PROGRAMAÇÃO DA TARDE</title>
+    <programme start="20261130150000 +0000" stop="20261130163000 +0000" channel="radioportimao">
+        <title lang="pt">UM CERTO ORIENTE (</title>
     </programme>
-    <programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="radioportimao">
-        <title lang="pt">HORA DO BRASIL / FADO</title>
+    <programme start="20261130163000 +0000" stop="20261130170000 +0000" channel="radioportimao">
+        <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
+    </programme>
+    <programme start="20261130170000 +0000" stop="20261201170000 +0000" channel="radioportimao">
+        <title lang="pt">HORA DO BRASIL</title>
+    </programme>
+    <programme start="20261130170000 +0000" stop="20261130173000 +0000" channel="radioportimao">
+        <title lang="pt">FADO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261130173000 +0000" stop="20261201173000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261130173000 +0000" stop="20261130180000 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÓES DE FÁBIO FERNANDES (5ª FEIRA)</title>
     </programme>
     <programme start="20261130180000 +0000" stop="20261130190000 +0000" channel="radioportimao">
         <title lang="pt">SUPER KIZOMBA</title>
@@ -146,23 +134,56 @@
     <programme start="20261130193000 +0000" stop="20261130200000 +0000" channel="radioportimao">
         <title lang="pt">PARODIANTES DE LISBOA</title>
     </programme>
-    <programme start="20261130200000 +0000" stop="20261201000000 +0000" channel="radioportimao">
-        <title lang="pt">PROGRAMAÇÃO NOCTURNA</title>
+    <programme start="20261130200000 +0000" stop="20261201200000 +0000" channel="radioportimao">
+        <title lang="pt">NO OUTRO LADO DO FM (</title>
+    </programme>
+    <programme start="20261130200000 +0000" stop="20261130210000 +0000" channel="radioportimao">
+        <title lang="pt">PONTO DE ENCONTRO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261130210000 +0000" stop="20261201210000 +0000" channel="radioportimao">
+        <title lang="pt">NOVOS VALORES (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261130210000 +0000" stop="20261130220000 +0000" channel="radioportimao">
+        <title lang="pt">CIDADE+ (5ª FEIRA)</title>
+    </programme>
+    <programme start="20261130220000 +0000" stop="20261130230000 +0000" channel="radioportimao">
+        <title lang="pt">AB PLAY (</title>
+    </programme>
+    <programme start="20261130230000 +0000" stop="20261201000000 +0000" channel="radioportimao">
+        <title lang="pt">CASCAIS GARAGE (3ª FEIRA)</title>
     </programme>
     <programme start="20261201000000 +0000" stop="20261201050000 +0000" channel="radioportimao">
         <title lang="pt">PLAYLIST OLP POP</title>
     </programme>
     <programme start="20261201050000 +0000" stop="20261201080000 +0000" channel="radioportimao">
-        <title lang="pt">MÚSICA NO CORAÇÃO</title>
+        <title lang="pt">MUSICA NO CORAÇÃO</title>
     </programme>
     <programme start="20261201080000 +0000" stop="20261201083000 +0000" channel="radioportimao">
         <title lang="pt">INFORMAÇÃO</title>
     </programme>
     <programme start="20261201083000 +0000" stop="20261201100000 +0000" channel="radioportimao">
-        <title lang="pt">PRAZERES INTERROMPIDOS</title>
+        <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
     </programme>
-    <programme start="20261201100000 +0000" stop="20261201123000 +0000" channel="radioportimao">
+    <programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="radioportimao">
         <title lang="pt">CAFÉ & COMPANHIA</title>
+    </programme>
+    <programme start="20261201103000 +0000" stop="20261202103000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261201103000 +0000" stop="20261201103500 +0000" channel="radioportimao">
+        <title lang="pt">UMA MÚSICA PARA A MESA DO CANTO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261201103500 +0000" stop="20261201104000 +0000" channel="radioportimao">
+        <title lang="pt">ALMANAQUE</title>
+    </programme>
+    <programme start="20261201104000 +0000" stop="20261201113000 +0000" channel="radioportimao">
+        <title lang="pt">DESTAQUES DA IMPRENSA REGIONAL (5ª FEIRA)</title>
+    </programme>
+    <programme start="20261201113000 +0000" stop="20261202113000 +0000" channel="radioportimao">
+        <title lang="pt">CELEBRIDADES INTERNACIONAIS (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261201113000 +0000" stop="20261201123000 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÕES DE FÁBIO FERNANDES (5ª FEIRA)</title>
     </programme>
     <programme start="20261201123000 +0000" stop="20261201130000 +0000" channel="radioportimao">
         <title lang="pt">PARODIANTES DE LISBOA</title>
@@ -170,14 +191,35 @@
     <programme start="20261201130000 +0000" stop="20261201140000 +0000" channel="radioportimao">
         <title lang="pt">INTERVALO</title>
     </programme>
+    <programme start="20261201140000 +0000" stop="20261202140000 +0000" channel="radioportimao">
+        <title lang="pt">INFORMAÇÃO</title>
+    </programme>
+    <programme start="20261201140000 +0000" stop="20261202140000 +0000" channel="radioportimao">
+        <title lang="pt">100 PALAVRAS – GRATO (</title>
+    </programme>
+    <programme start="20261201140000 +0000" stop="20261202140000 +0000" channel="radioportimao">
+        <title lang="pt">ENTRE NOTAS DE MÚSICA (3ª, 5ª E 6ª FEIRA)</title>
+    </programme>
     <programme start="20261201140000 +0000" stop="20261201150000 +0000" channel="radioportimao">
-        <title lang="pt">INFORMAÇÃO / ESPAÇO REGIONAL</title>
+        <title lang="pt">PROGRAMA KARRANCA (4ª FEIRA)</title>
     </programme>
-    <programme start="20261201150000 +0000" stop="20261201170000 +0000" channel="radioportimao">
-        <title lang="pt">PROGRAMAÇÃO DA TARDE</title>
+    <programme start="20261201150000 +0000" stop="20261201163000 +0000" channel="radioportimao">
+        <title lang="pt">UM CERTO ORIENTE (</title>
     </programme>
-    <programme start="20261201170000 +0000" stop="20261201180000 +0000" channel="radioportimao">
-        <title lang="pt">HORA DO BRASIL / FADO</title>
+    <programme start="20261201163000 +0000" stop="20261201170000 +0000" channel="radioportimao">
+        <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
+    </programme>
+    <programme start="20261201170000 +0000" stop="20261202170000 +0000" channel="radioportimao">
+        <title lang="pt">HORA DO BRASIL</title>
+    </programme>
+    <programme start="20261201170000 +0000" stop="20261201173000 +0000" channel="radioportimao">
+        <title lang="pt">FADO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261201173000 +0000" stop="20261202173000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261201173000 +0000" stop="20261201180000 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÓES DE FÁBIO FERNANDES (5ª FEIRA)</title>
     </programme>
     <programme start="20261201180000 +0000" stop="20261201190000 +0000" channel="radioportimao">
         <title lang="pt">SUPER KIZOMBA</title>
@@ -191,20 +233,56 @@
     <programme start="20261201193000 +0000" stop="20261201200000 +0000" channel="radioportimao">
         <title lang="pt">PARODIANTES DE LISBOA</title>
     </programme>
-    <programme start="20261201200000 +0000" stop="20261202000000 +0000" channel="radioportimao">
-        <title lang="pt">PROGRAMAÇÃO NOCTURNA</title>
+    <programme start="20261201200000 +0000" stop="20261202200000 +0000" channel="radioportimao">
+        <title lang="pt">NO OUTRO LADO DO FM (</title>
+    </programme>
+    <programme start="20261201200000 +0000" stop="20261201210000 +0000" channel="radioportimao">
+        <title lang="pt">PONTO DE ENCONTRO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261201210000 +0000" stop="20261202210000 +0000" channel="radioportimao">
+        <title lang="pt">NOVOS VALORES (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261201210000 +0000" stop="20261201220000 +0000" channel="radioportimao">
+        <title lang="pt">CIDADE+ (5ª FEIRA)</title>
+    </programme>
+    <programme start="20261201220000 +0000" stop="20261201230000 +0000" channel="radioportimao">
+        <title lang="pt">AB PLAY (</title>
+    </programme>
+    <programme start="20261201230000 +0000" stop="20261202000000 +0000" channel="radioportimao">
+        <title lang="pt">CASCAIS GARAGE (3ª FEIRA)</title>
     </programme>
     <programme start="20261202000000 +0000" stop="20261202050000 +0000" channel="radioportimao">
         <title lang="pt">PLAYLIST OLP POP</title>
     </programme>
     <programme start="20261202050000 +0000" stop="20261202080000 +0000" channel="radioportimao">
-        <title lang="pt">MÚSICA NO CORAÇÃO</title>
+        <title lang="pt">MUSICA NO CORAÇÃO</title>
     </programme>
     <programme start="20261202080000 +0000" stop="20261202083000 +0000" channel="radioportimao">
         <title lang="pt">INFORMAÇÃO</title>
     </programme>
-    <programme start="20261202100000 +0000" stop="20261202123000 +0000" channel="radioportimao">
+    <programme start="20261202083000 +0000" stop="20261202100000 +0000" channel="radioportimao">
+        <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
+    </programme>
+    <programme start="20261202100000 +0000" stop="20261202103000 +0000" channel="radioportimao">
         <title lang="pt">CAFÉ & COMPANHIA</title>
+    </programme>
+    <programme start="20261202103000 +0000" stop="20261203103000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261202103000 +0000" stop="20261202103500 +0000" channel="radioportimao">
+        <title lang="pt">UMA MÚSICA PARA A MESA DO CANTO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261202103500 +0000" stop="20261202104000 +0000" channel="radioportimao">
+        <title lang="pt">ALMANAQUE</title>
+    </programme>
+    <programme start="20261202104000 +0000" stop="20261202113000 +0000" channel="radioportimao">
+        <title lang="pt">DESTAQUES DA IMPRENSA REGIONAL (5ª FEIRA)</title>
+    </programme>
+    <programme start="20261202113000 +0000" stop="20261203113000 +0000" channel="radioportimao">
+        <title lang="pt">CELEBRIDADES INTERNACIONAIS (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261202113000 +0000" stop="20261202123000 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÕES DE FÁBIO FERNANDES (5ª FEIRA)</title>
     </programme>
     <programme start="20261202123000 +0000" stop="20261202130000 +0000" channel="radioportimao">
         <title lang="pt">PARODIANTES DE LISBOA</title>
@@ -212,14 +290,35 @@
     <programme start="20261202130000 +0000" stop="20261202140000 +0000" channel="radioportimao">
         <title lang="pt">INTERVALO</title>
     </programme>
+    <programme start="20261202140000 +0000" stop="20261203140000 +0000" channel="radioportimao">
+        <title lang="pt">INFORMAÇÃO</title>
+    </programme>
+    <programme start="20261202140000 +0000" stop="20261203140000 +0000" channel="radioportimao">
+        <title lang="pt">100 PALAVRAS – GRATO (</title>
+    </programme>
+    <programme start="20261202140000 +0000" stop="20261203140000 +0000" channel="radioportimao">
+        <title lang="pt">ENTRE NOTAS DE MÚSICA (3ª, 5ª E 6ª FEIRA)</title>
+    </programme>
     <programme start="20261202140000 +0000" stop="20261202150000 +0000" channel="radioportimao">
-        <title lang="pt">INFORMAÇÃO / ESPAÇO REGIONAL</title>
+        <title lang="pt">PROGRAMA KARRANCA (4ª FEIRA)</title>
     </programme>
-    <programme start="20261202150000 +0000" stop="20261202170000 +0000" channel="radioportimao">
-        <title lang="pt">PROGRAMAÇÃO DA TARDE</title>
+    <programme start="20261202150000 +0000" stop="20261202163000 +0000" channel="radioportimao">
+        <title lang="pt">UM CERTO ORIENTE (</title>
     </programme>
-    <programme start="20261202170000 +0000" stop="20261202180000 +0000" channel="radioportimao">
-        <title lang="pt">HORA DO BRASIL / FADO</title>
+    <programme start="20261202163000 +0000" stop="20261202170000 +0000" channel="radioportimao">
+        <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
+    </programme>
+    <programme start="20261202170000 +0000" stop="20261203170000 +0000" channel="radioportimao">
+        <title lang="pt">HORA DO BRASIL</title>
+    </programme>
+    <programme start="20261202170000 +0000" stop="20261202173000 +0000" channel="radioportimao">
+        <title lang="pt">FADO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261202173000 +0000" stop="20261203173000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261202173000 +0000" stop="20261202180000 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÓES DE FÁBIO FERNANDES (5ª FEIRA)</title>
     </programme>
     <programme start="20261202180000 +0000" stop="20261202190000 +0000" channel="radioportimao">
         <title lang="pt">SUPER KIZOMBA</title>
@@ -233,23 +332,56 @@
     <programme start="20261202193000 +0000" stop="20261202200000 +0000" channel="radioportimao">
         <title lang="pt">PARODIANTES DE LISBOA</title>
     </programme>
-    <programme start="20261202200000 +0000" stop="20261203000000 +0000" channel="radioportimao">
-        <title lang="pt">PROGRAMAÇÃO NOCTURNA</title>
+    <programme start="20261202200000 +0000" stop="20261203200000 +0000" channel="radioportimao">
+        <title lang="pt">NO OUTRO LADO DO FM (</title>
+    </programme>
+    <programme start="20261202200000 +0000" stop="20261202210000 +0000" channel="radioportimao">
+        <title lang="pt">PONTO DE ENCONTRO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261202210000 +0000" stop="20261203210000 +0000" channel="radioportimao">
+        <title lang="pt">NOVOS VALORES (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261202210000 +0000" stop="20261202220000 +0000" channel="radioportimao">
+        <title lang="pt">CIDADE+ (5ª FEIRA)</title>
+    </programme>
+    <programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="radioportimao">
+        <title lang="pt">AB PLAY (</title>
+    </programme>
+    <programme start="20261202230000 +0000" stop="20261203000000 +0000" channel="radioportimao">
+        <title lang="pt">CASCAIS GARAGE (3ª FEIRA)</title>
     </programme>
     <programme start="20261203000000 +0000" stop="20261203050000 +0000" channel="radioportimao">
         <title lang="pt">PLAYLIST OLP POP</title>
     </programme>
     <programme start="20261203050000 +0000" stop="20261203080000 +0000" channel="radioportimao">
-        <title lang="pt">MÚSICA NO CORAÇÃO</title>
+        <title lang="pt">MUSICA NO CORAÇÃO</title>
     </programme>
     <programme start="20261203080000 +0000" stop="20261203083000 +0000" channel="radioportimao">
         <title lang="pt">INFORMAÇÃO</title>
     </programme>
     <programme start="20261203083000 +0000" stop="20261203100000 +0000" channel="radioportimao">
-        <title lang="pt">PRAZERES INTERROMPIDOS</title>
+        <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
     </programme>
-    <programme start="20261203100000 +0000" stop="20261203123000 +0000" channel="radioportimao">
+    <programme start="20261203100000 +0000" stop="20261203103000 +0000" channel="radioportimao">
         <title lang="pt">CAFÉ & COMPANHIA</title>
+    </programme>
+    <programme start="20261203103000 +0000" stop="20261204103000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261203103000 +0000" stop="20261203103500 +0000" channel="radioportimao">
+        <title lang="pt">UMA MÚSICA PARA A MESA DO CANTO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261203103500 +0000" stop="20261203104000 +0000" channel="radioportimao">
+        <title lang="pt">ALMANAQUE</title>
+    </programme>
+    <programme start="20261203104000 +0000" stop="20261203113000 +0000" channel="radioportimao">
+        <title lang="pt">DESTAQUES DA IMPRENSA REGIONAL (5ª FEIRA)</title>
+    </programme>
+    <programme start="20261203113000 +0000" stop="20261204113000 +0000" channel="radioportimao">
+        <title lang="pt">CELEBRIDADES INTERNACIONAIS (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261203113000 +0000" stop="20261203123000 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÕES DE FÁBIO FERNANDES (5ª FEIRA)</title>
     </programme>
     <programme start="20261203123000 +0000" stop="20261203130000 +0000" channel="radioportimao">
         <title lang="pt">PARODIANTES DE LISBOA</title>
@@ -257,14 +389,35 @@
     <programme start="20261203130000 +0000" stop="20261203140000 +0000" channel="radioportimao">
         <title lang="pt">INTERVALO</title>
     </programme>
+    <programme start="20261203140000 +0000" stop="20261204140000 +0000" channel="radioportimao">
+        <title lang="pt">INFORMAÇÃO</title>
+    </programme>
+    <programme start="20261203140000 +0000" stop="20261204140000 +0000" channel="radioportimao">
+        <title lang="pt">100 PALAVRAS – GRATO (</title>
+    </programme>
+    <programme start="20261203140000 +0000" stop="20261204140000 +0000" channel="radioportimao">
+        <title lang="pt">ENTRE NOTAS DE MÚSICA (3ª, 5ª E 6ª FEIRA)</title>
+    </programme>
     <programme start="20261203140000 +0000" stop="20261203150000 +0000" channel="radioportimao">
-        <title lang="pt">INFORMAÇÃO / ESPAÇO REGIONAL</title>
+        <title lang="pt">PROGRAMA KARRANCA (4ª FEIRA)</title>
     </programme>
-    <programme start="20261203150000 +0000" stop="20261203170000 +0000" channel="radioportimao">
-        <title lang="pt">PROGRAMAÇÃO DA TARDE</title>
+    <programme start="20261203150000 +0000" stop="20261203163000 +0000" channel="radioportimao">
+        <title lang="pt">UM CERTO ORIENTE (</title>
     </programme>
-    <programme start="20261203170000 +0000" stop="20261203180000 +0000" channel="radioportimao">
-        <title lang="pt">HORA DO BRASIL / FADO</title>
+    <programme start="20261203163000 +0000" stop="20261203170000 +0000" channel="radioportimao">
+        <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
+    </programme>
+    <programme start="20261203170000 +0000" stop="20261204170000 +0000" channel="radioportimao">
+        <title lang="pt">HORA DO BRASIL</title>
+    </programme>
+    <programme start="20261203170000 +0000" stop="20261203173000 +0000" channel="radioportimao">
+        <title lang="pt">FADO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261203173000 +0000" stop="20261204173000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261203173000 +0000" stop="20261203180000 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÓES DE FÁBIO FERNANDES (5ª FEIRA)</title>
     </programme>
     <programme start="20261203180000 +0000" stop="20261203190000 +0000" channel="radioportimao">
         <title lang="pt">SUPER KIZOMBA</title>
@@ -278,20 +431,56 @@
     <programme start="20261203193000 +0000" stop="20261203200000 +0000" channel="radioportimao">
         <title lang="pt">PARODIANTES DE LISBOA</title>
     </programme>
-    <programme start="20261203200000 +0000" stop="20261204000000 +0000" channel="radioportimao">
-        <title lang="pt">PROGRAMAÇÃO NOCTURNA</title>
+    <programme start="20261203200000 +0000" stop="20261204200000 +0000" channel="radioportimao">
+        <title lang="pt">NO OUTRO LADO DO FM (</title>
+    </programme>
+    <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="radioportimao">
+        <title lang="pt">PONTO DE ENCONTRO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261203210000 +0000" stop="20261204210000 +0000" channel="radioportimao">
+        <title lang="pt">NOVOS VALORES (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261203210000 +0000" stop="20261203220000 +0000" channel="radioportimao">
+        <title lang="pt">CIDADE+ (5ª FEIRA)</title>
+    </programme>
+    <programme start="20261203220000 +0000" stop="20261203230000 +0000" channel="radioportimao">
+        <title lang="pt">AB PLAY (</title>
+    </programme>
+    <programme start="20261203230000 +0000" stop="20261204000000 +0000" channel="radioportimao">
+        <title lang="pt">CASCAIS GARAGE (3ª FEIRA)</title>
     </programme>
     <programme start="20261204000000 +0000" stop="20261204050000 +0000" channel="radioportimao">
         <title lang="pt">PLAYLIST OLP POP</title>
     </programme>
     <programme start="20261204050000 +0000" stop="20261204080000 +0000" channel="radioportimao">
-        <title lang="pt">MÚSICA NO CORAÇÃO</title>
+        <title lang="pt">MUSICA NO CORAÇÃO</title>
     </programme>
     <programme start="20261204080000 +0000" stop="20261204083000 +0000" channel="radioportimao">
         <title lang="pt">INFORMAÇÃO</title>
     </programme>
-    <programme start="20261204100000 +0000" stop="20261204123000 +0000" channel="radioportimao">
+    <programme start="20261204083000 +0000" stop="20261204100000 +0000" channel="radioportimao">
+        <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
+    </programme>
+    <programme start="20261204100000 +0000" stop="20261204103000 +0000" channel="radioportimao">
         <title lang="pt">CAFÉ & COMPANHIA</title>
+    </programme>
+    <programme start="20261204103000 +0000" stop="20261205103000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261204103000 +0000" stop="20261204103500 +0000" channel="radioportimao">
+        <title lang="pt">UMA MÚSICA PARA A MESA DO CANTO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261204103500 +0000" stop="20261204104000 +0000" channel="radioportimao">
+        <title lang="pt">ALMANAQUE</title>
+    </programme>
+    <programme start="20261204104000 +0000" stop="20261204113000 +0000" channel="radioportimao">
+        <title lang="pt">DESTAQUES DA IMPRENSA REGIONAL (5ª FEIRA)</title>
+    </programme>
+    <programme start="20261204113000 +0000" stop="20261205113000 +0000" channel="radioportimao">
+        <title lang="pt">CELEBRIDADES INTERNACIONAIS (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261204113000 +0000" stop="20261204123000 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÕES DE FÁBIO FERNANDES (5ª FEIRA)</title>
     </programme>
     <programme start="20261204123000 +0000" stop="20261204130000 +0000" channel="radioportimao">
         <title lang="pt">PARODIANTES DE LISBOA</title>
@@ -299,14 +488,35 @@
     <programme start="20261204130000 +0000" stop="20261204140000 +0000" channel="radioportimao">
         <title lang="pt">INTERVALO</title>
     </programme>
+    <programme start="20261204140000 +0000" stop="20261205140000 +0000" channel="radioportimao">
+        <title lang="pt">INFORMAÇÃO</title>
+    </programme>
+    <programme start="20261204140000 +0000" stop="20261205140000 +0000" channel="radioportimao">
+        <title lang="pt">100 PALAVRAS – GRATO (</title>
+    </programme>
+    <programme start="20261204140000 +0000" stop="20261205140000 +0000" channel="radioportimao">
+        <title lang="pt">ENTRE NOTAS DE MÚSICA (3ª, 5ª E 6ª FEIRA)</title>
+    </programme>
     <programme start="20261204140000 +0000" stop="20261204150000 +0000" channel="radioportimao">
-        <title lang="pt">INFORMAÇÃO / ESPAÇO REGIONAL</title>
+        <title lang="pt">PROGRAMA KARRANCA (4ª FEIRA)</title>
     </programme>
-    <programme start="20261204150000 +0000" stop="20261204170000 +0000" channel="radioportimao">
-        <title lang="pt">PROGRAMAÇÃO DA TARDE</title>
+    <programme start="20261204150000 +0000" stop="20261204163000 +0000" channel="radioportimao">
+        <title lang="pt">UM CERTO ORIENTE (</title>
     </programme>
-    <programme start="20261204170000 +0000" stop="20261204180000 +0000" channel="radioportimao">
-        <title lang="pt">HORA DO BRASIL / FADO</title>
+    <programme start="20261204163000 +0000" stop="20261204170000 +0000" channel="radioportimao">
+        <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
+    </programme>
+    <programme start="20261204170000 +0000" stop="20261205170000 +0000" channel="radioportimao">
+        <title lang="pt">HORA DO BRASIL</title>
+    </programme>
+    <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="radioportimao">
+        <title lang="pt">FADO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261204173000 +0000" stop="20261205173000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261204173000 +0000" stop="20261204180000 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÓES DE FÁBIO FERNANDES (5ª FEIRA)</title>
     </programme>
     <programme start="20261204180000 +0000" stop="20261204190000 +0000" channel="radioportimao">
         <title lang="pt">SUPER KIZOMBA</title>
@@ -320,7 +530,76 @@
     <programme start="20261204193000 +0000" stop="20261204200000 +0000" channel="radioportimao">
         <title lang="pt">PARODIANTES DE LISBOA</title>
     </programme>
-    <programme start="20261204200000 +0000" stop="20261205000000 +0000" channel="radioportimao">
-        <title lang="pt">PROGRAMAÇÃO NOCTURNA</title>
+    <programme start="20261204200000 +0000" stop="20261205200000 +0000" channel="radioportimao">
+        <title lang="pt">NO OUTRO LADO DO FM (</title>
+    </programme>
+    <programme start="20261204200000 +0000" stop="20261204210000 +0000" channel="radioportimao">
+        <title lang="pt">PONTO DE ENCONTRO (6ª FEIRA)</title>
+    </programme>
+    <programme start="20261204210000 +0000" stop="20261205210000 +0000" channel="radioportimao">
+        <title lang="pt">NOVOS VALORES (4ª FEIRA)</title>
+    </programme>
+    <programme start="20261204210000 +0000" stop="20261204220000 +0000" channel="radioportimao">
+        <title lang="pt">CIDADE+ (5ª FEIRA)</title>
+    </programme>
+    <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="radioportimao">
+        <title lang="pt">AB PLAY (</title>
+    </programme>
+    <programme start="20261204230000 +0000" stop="20261205000000 +0000" channel="radioportimao">
+        <title lang="pt">CASCAIS GARAGE (3ª FEIRA)</title>
+    </programme>
+    <programme start="20261205000000 +0000" stop="20261205010000 +0000" channel="radioportimao">
+        <title lang="pt">CASSETRO IN THE MIX</title>
+    </programme>
+    <programme start="20261205010000 +0000" stop="20261205050000 +0000" channel="radioportimao">
+        <title lang="pt">PLAYLIST POP E OLD POP</title>
+    </programme>
+    <programme start="20261205050000 +0000" stop="20261205080000 +0000" channel="radioportimao">
+        <title lang="pt">MÚSICA NO CORAÇÃO</title>
+    </programme>
+    <programme start="20261205080000 +0000" stop="20261205083000 +0000" channel="radioportimao">
+        <title lang="pt">NOTICIAS</title>
+    </programme>
+    <programme start="20261205083000 +0000" stop="20261205100000 +0000" channel="radioportimao">
+        <title lang="pt">PRAZERES INTERROMPIDOS</title>
+    </programme>
+    <programme start="20261205100000 +0000" stop="20261205120600 +0000" channel="radioportimao">
+        <title lang="pt">CLUBE MHz</title>
+    </programme>
+    <programme start="20261205120600 +0000" stop="20261205121500 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÕES</title>
+    </programme>
+    <programme start="20261205121500 +0000" stop="20261205124000 +0000" channel="radioportimao">
+        <title lang="pt">OS DIAS DA HISTÓRIA</title>
+    </programme>
+    <programme start="20261205124000 +0000" stop="20261205140000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL</title>
+    </programme>
+    <programme start="20261205140000 +0000" stop="20261205150000 +0000" channel="radioportimao">
+        <title lang="pt">NOTICIAS</title>
+    </programme>
+    <programme start="20261205150000 +0000" stop="20261205160000 +0000" channel="radioportimao">
+        <title lang="pt">AB PLAY</title>
+    </programme>
+    <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="radioportimao">
+        <title lang="pt">AB PLAY</title>
+    </programme>
+    <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="radioportimao">
+        <title lang="pt">HORA DO BRASIL</title>
+    </programme>
+    <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="radioportimao">
+        <title lang="pt">TOP 10 KIZOMBA</title>
+    </programme>
+    <programme start="20261205190000 +0000" stop="20261205191000 +0000" channel="radioportimao">
+        <title lang="pt">NOTICIAS</title>
+    </programme>
+    <programme start="20261205191000 +0000" stop="20261205200000 +0000" channel="radioportimao">
+        <title lang="pt">ANOS 80/90</title>
+    </programme>
+    <programme start="20261205200000 +0000" stop="20261205210000 +0000" channel="radioportimao">
+        <title lang="pt">UM CERTO ORIENTE</title>
+    </programme>
+    <programme start="20261205210000 +0000" stop="20261206000000 +0000" channel="radioportimao">
+        <title lang="pt">CONVERSAS À MESA (PENÚLTIMOS</title>
     </programme>
 </tv>
