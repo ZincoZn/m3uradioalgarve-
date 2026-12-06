@@ -5,60 +5,6 @@
         <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/radioportimao.png"/>
     </channel>
 
-    <programme start="20261205000000 +0000" stop="20261205010000 +0000" channel="radioportimao">
-        <title lang="pt">CASSETRO IN THE MIX</title>
-    </programme>
-    <programme start="20261205010000 +0000" stop="20261205050000 +0000" channel="radioportimao">
-        <title lang="pt">PLAYLIST POP E OLD POP</title>
-    </programme>
-    <programme start="20261205050000 +0000" stop="20261205080000 +0000" channel="radioportimao">
-        <title lang="pt">MÚSICA NO CORAÇÃO</title>
-    </programme>
-    <programme start="20261205080000 +0000" stop="20261205083000 +0000" channel="radioportimao">
-        <title lang="pt">NOTICIAS</title>
-    </programme>
-    <programme start="20261205083000 +0000" stop="20261205100000 +0000" channel="radioportimao">
-        <title lang="pt">PRAZERES INTERROMPIDOS</title>
-    </programme>
-    <programme start="20261205100000 +0000" stop="20261205120600 +0000" channel="radioportimao">
-        <title lang="pt">CLUBE MHz</title>
-    </programme>
-    <programme start="20261205120600 +0000" stop="20261205121500 +0000" channel="radioportimao">
-        <title lang="pt">REFLEXÕES</title>
-    </programme>
-    <programme start="20261205121500 +0000" stop="20261205124000 +0000" channel="radioportimao">
-        <title lang="pt">OS DIAS DA HISTÓRIA</title>
-    </programme>
-    <programme start="20261205124000 +0000" stop="20261205140000 +0000" channel="radioportimao">
-        <title lang="pt">AS CRÓNICAS DA ISABEL</title>
-    </programme>
-    <programme start="20261205140000 +0000" stop="20261205150000 +0000" channel="radioportimao">
-        <title lang="pt">NOTICIAS</title>
-    </programme>
-    <programme start="20261205150000 +0000" stop="20261205160000 +0000" channel="radioportimao">
-        <title lang="pt">AB PLAY</title>
-    </programme>
-    <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="radioportimao">
-        <title lang="pt">AB PLAY</title>
-    </programme>
-    <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="radioportimao">
-        <title lang="pt">HORA DO BRASIL</title>
-    </programme>
-    <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="radioportimao">
-        <title lang="pt">TOP 10 KIZOMBA</title>
-    </programme>
-    <programme start="20261205190000 +0000" stop="20261205191000 +0000" channel="radioportimao">
-        <title lang="pt">NOTICIAS</title>
-    </programme>
-    <programme start="20261205191000 +0000" stop="20261205200000 +0000" channel="radioportimao">
-        <title lang="pt">ANOS 80/90</title>
-    </programme>
-    <programme start="20261205200000 +0000" stop="20261205210000 +0000" channel="radioportimao">
-        <title lang="pt">UM CERTO ORIENTE</title>
-    </programme>
-    <programme start="20261205210000 +0000" stop="20261206000000 +0000" channel="radioportimao">
-        <title lang="pt">CONVERSAS À MESA (PENÚLTIMOS</title>
-    </programme>
     <programme start="20261206000000 +0000" stop="20261206010000 +0000" channel="radioportimao">
         <title lang="pt">DJ ULISSE DAPA</title>
     </programme>
@@ -601,5 +547,59 @@
     </programme>
     <programme start="20261211230000 +0000" stop="20261212000000 +0000" channel="radioportimao">
         <title lang="pt">CASCAIS GARAGE (3ª FEIRA)</title>
+    </programme>
+    <programme start="20261212000000 +0000" stop="20261212010000 +0000" channel="radioportimao">
+        <title lang="pt">CASSETRO IN THE MIX</title>
+    </programme>
+    <programme start="20261212010000 +0000" stop="20261212050000 +0000" channel="radioportimao">
+        <title lang="pt">PLAYLIST POP E OLD POP</title>
+    </programme>
+    <programme start="20261212050000 +0000" stop="20261212080000 +0000" channel="radioportimao">
+        <title lang="pt">MÚSICA NO CORAÇÃO</title>
+    </programme>
+    <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="radioportimao">
+        <title lang="pt">NOTICIAS</title>
+    </programme>
+    <programme start="20261212083000 +0000" stop="20261212100000 +0000" channel="radioportimao">
+        <title lang="pt">PRAZERES INTERROMPIDOS</title>
+    </programme>
+    <programme start="20261212100000 +0000" stop="20261212120600 +0000" channel="radioportimao">
+        <title lang="pt">CLUBE MHz</title>
+    </programme>
+    <programme start="20261212120600 +0000" stop="20261212121500 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÕES</title>
+    </programme>
+    <programme start="20261212121500 +0000" stop="20261212124000 +0000" channel="radioportimao">
+        <title lang="pt">OS DIAS DA HISTÓRIA</title>
+    </programme>
+    <programme start="20261212124000 +0000" stop="20261212140000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL</title>
+    </programme>
+    <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="radioportimao">
+        <title lang="pt">NOTICIAS</title>
+    </programme>
+    <programme start="20261212150000 +0000" stop="20261212160000 +0000" channel="radioportimao">
+        <title lang="pt">AB PLAY</title>
+    </programme>
+    <programme start="20261212160000 +0000" stop="20261212170000 +0000" channel="radioportimao">
+        <title lang="pt">AB PLAY</title>
+    </programme>
+    <programme start="20261212170000 +0000" stop="20261212180000 +0000" channel="radioportimao">
+        <title lang="pt">HORA DO BRASIL</title>
+    </programme>
+    <programme start="20261212180000 +0000" stop="20261212190000 +0000" channel="radioportimao">
+        <title lang="pt">TOP 10 KIZOMBA</title>
+    </programme>
+    <programme start="20261212190000 +0000" stop="20261212191000 +0000" channel="radioportimao">
+        <title lang="pt">NOTICIAS</title>
+    </programme>
+    <programme start="20261212191000 +0000" stop="20261212200000 +0000" channel="radioportimao">
+        <title lang="pt">ANOS 80/90</title>
+    </programme>
+    <programme start="20261212200000 +0000" stop="20261212210000 +0000" channel="radioportimao">
+        <title lang="pt">UM CERTO ORIENTE</title>
+    </programme>
+    <programme start="20261212210000 +0000" stop="20261213000000 +0000" channel="radioportimao">
+        <title lang="pt">CONVERSAS À MESA (PENÚLTIMOS</title>
     </programme>
 </tv>
