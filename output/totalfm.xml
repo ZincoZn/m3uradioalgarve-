@@ -5,18 +5,6 @@
         <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/radiototalfm.png"/>
     </channel>
 
-    <programme start="20261212000000 +0000" stop="20261212070000 +0000" channel="radiototalfm">
-        <title lang="pt">Madrugada Total</title>
-    </programme>
-    <programme start="20261212070000 +0000" stop="20261212130000 +0000" channel="radiototalfm">
-        <title lang="pt">Manhãs Total FM</title>
-    </programme>
-    <programme start="20261212130000 +0000" stop="20261212200000 +0000" channel="radiototalfm">
-        <title lang="pt">Tardes Total FM</title>
-    </programme>
-    <programme start="20261212200000 +0000" stop="20261212235900 +0000" channel="radiototalfm">
-        <title lang="pt">Noite Total</title>
-    </programme>
     <programme start="20261213000000 +0000" stop="20261213070000 +0000" channel="radiototalfm">
         <title lang="pt">Madrugada Total</title>
     </programme>
@@ -87,6 +75,18 @@
         <title lang="pt">Tardes Total FM</title>
     </programme>
     <programme start="20261218200000 +0000" stop="20261218235900 +0000" channel="radiototalfm">
+        <title lang="pt">Noite Total</title>
+    </programme>
+    <programme start="20261219000000 +0000" stop="20261219070000 +0000" channel="radiototalfm">
+        <title lang="pt">Madrugada Total</title>
+    </programme>
+    <programme start="20261219070000 +0000" stop="20261219130000 +0000" channel="radiototalfm">
+        <title lang="pt">Manhãs Total FM</title>
+    </programme>
+    <programme start="20261219130000 +0000" stop="20261219200000 +0000" channel="radiototalfm">
+        <title lang="pt">Tardes Total FM</title>
+    </programme>
+    <programme start="20261219200000 +0000" stop="20261219235900 +0000" channel="radiototalfm">
         <title lang="pt">Noite Total</title>
     </programme>
 </tv>
