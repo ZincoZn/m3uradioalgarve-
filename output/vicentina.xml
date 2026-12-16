@@ -5,30 +5,6 @@
         <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/radiovecintina.jpeg"/>
     </channel>
 
-    <programme start="20261214000000 +0000" stop="20261214070000 +0000" channel="radiovicentina">
-        <title lang="pt">Madrugada Vicentina</title>
-    </programme>
-    <programme start="20261214070000 +0000" stop="20261214130000 +0000" channel="radiovicentina">
-        <title lang="pt">Manhãs Vicentina FM</title>
-    </programme>
-    <programme start="20261214130000 +0000" stop="20261214200000 +0000" channel="radiovicentina">
-        <title lang="pt">Tardes Vicentina</title>
-    </programme>
-    <programme start="20261214200000 +0000" stop="20261214235900 +0000" channel="radiovicentina">
-        <title lang="pt">Noites Vicentina FM</title>
-    </programme>
-    <programme start="20261215000000 +0000" stop="20261215070000 +0000" channel="radiovicentina">
-        <title lang="pt">Madrugada Vicentina</title>
-    </programme>
-    <programme start="20261215070000 +0000" stop="20261215130000 +0000" channel="radiovicentina">
-        <title lang="pt">Manhãs Vicentina FM</title>
-    </programme>
-    <programme start="20261215130000 +0000" stop="20261215200000 +0000" channel="radiovicentina">
-        <title lang="pt">Tardes Vicentina</title>
-    </programme>
-    <programme start="20261215200000 +0000" stop="20261215235900 +0000" channel="radiovicentina">
-        <title lang="pt">Noites Vicentina FM</title>
-    </programme>
     <programme start="20261216000000 +0000" stop="20261216070000 +0000" channel="radiovicentina">
         <title lang="pt">Madrugada Vicentina</title>
     </programme>
@@ -87,6 +63,30 @@
         <title lang="pt">Tardes Vicentina</title>
     </programme>
     <programme start="20261220200000 +0000" stop="20261220235900 +0000" channel="radiovicentina">
+        <title lang="pt">Noites Vicentina FM</title>
+    </programme>
+    <programme start="20261221000000 +0000" stop="20261221070000 +0000" channel="radiovicentina">
+        <title lang="pt">Madrugada Vicentina</title>
+    </programme>
+    <programme start="20261221070000 +0000" stop="20261221130000 +0000" channel="radiovicentina">
+        <title lang="pt">Manhãs Vicentina FM</title>
+    </programme>
+    <programme start="20261221130000 +0000" stop="20261221200000 +0000" channel="radiovicentina">
+        <title lang="pt">Tardes Vicentina</title>
+    </programme>
+    <programme start="20261221200000 +0000" stop="20261221235900 +0000" channel="radiovicentina">
+        <title lang="pt">Noites Vicentina FM</title>
+    </programme>
+    <programme start="20261222000000 +0000" stop="20261222070000 +0000" channel="radiovicentina">
+        <title lang="pt">Madrugada Vicentina</title>
+    </programme>
+    <programme start="20261222070000 +0000" stop="20261222130000 +0000" channel="radiovicentina">
+        <title lang="pt">Manhãs Vicentina FM</title>
+    </programme>
+    <programme start="20261222130000 +0000" stop="20261222200000 +0000" channel="radiovicentina">
+        <title lang="pt">Tardes Vicentina</title>
+    </programme>
+    <programme start="20261222200000 +0000" stop="20261222235900 +0000" channel="radiovicentina">
         <title lang="pt">Noites Vicentina FM</title>
     </programme>
 </tv>
