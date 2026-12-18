@@ -5,382 +5,88 @@
         <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/radiogilao.png"/>
     </channel>
 
-    <programme start="20261217001000 +0000" stop="20261217065900 +0000" channel="radiogilao">
-        <title lang="pt">Madrugadas Rádio</title>
-    </programme>
-    <programme start="20261217071500 +0000" stop="20261217075900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs Rádio</title>
-    </programme>
-    <programme start="20261217081000 +0000" stop="20261217085900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs Rádio</title>
-    </programme>
-    <programme start="20261217091000 +0000" stop="20261217095900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs Rádio</title>
-    </programme>
-    <programme start="20261217101000 +0000" stop="20261217105900 +0000" channel="radiogilao">
-        <title lang="pt">Haja Manhã</title>
-    </programme>
-    <programme start="20261217110500 +0000" stop="20261217115900 +0000" channel="radiogilao">
-        <title lang="pt">Haja Manhã</title>
-    </programme>
-    <programme start="20261217122000 +0000" stop="20261217125900 +0000" channel="radiogilao">
-        <title lang="pt">Música a Gosto</title>
-    </programme>
-    <programme start="20261217131000 +0000" stop="20261217135900 +0000" channel="radiogilao">
-        <title lang="pt">Hora de Almoço</title>
-    </programme>
-    <programme start="20261217140500 +0000" stop="20261217145900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261217150500 +0000" stop="20261217155900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261217160500 +0000" stop="20261217165900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261217171000 +0000" stop="20261217175900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261217182000 +0000" stop="20261217185900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261217191500 +0000" stop="20261217195900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261217200500 +0000" stop="20261217205900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261217211000 +0000" stop="20261217215900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261217221500 +0000" stop="20261217225900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261217230100 +0000" stop="20261217235900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
     <programme start="20261218001000 +0000" stop="20261218065900 +0000" channel="radiogilao">
         <title lang="pt">Madrugadas Rádio</title>
     </programme>
-    <programme start="20261218071500 +0000" stop="20261218075900 +0000" channel="radiogilao">
+    <programme start="20261218071500 +0000" stop="20261218135900 +0000" channel="radiogilao">
         <title lang="pt">Manhãs Rádio</title>
     </programme>
-    <programme start="20261218081000 +0000" stop="20261218085900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs Rádio</title>
-    </programme>
-    <programme start="20261218091000 +0000" stop="20261218095900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs Rádio</title>
-    </programme>
-    <programme start="20261218101000 +0000" stop="20261218105900 +0000" channel="radiogilao">
-        <title lang="pt">Haja Manhã</title>
-    </programme>
-    <programme start="20261218110500 +0000" stop="20261218115900 +0000" channel="radiogilao">
-        <title lang="pt">Haja Manhã</title>
-    </programme>
-    <programme start="20261218122000 +0000" stop="20261218125900 +0000" channel="radiogilao">
-        <title lang="pt">Música a Gosto</title>
-    </programme>
-    <programme start="20261218131000 +0000" stop="20261218135900 +0000" channel="radiogilao">
-        <title lang="pt">Hora de Almoço</title>
-    </programme>
-    <programme start="20261218140500 +0000" stop="20261218145900 +0000" channel="radiogilao">
+    <programme start="20261218140500 +0000" stop="20261218195900 +0000" channel="radiogilao">
         <title lang="pt">Tardes Rádio</title>
     </programme>
-    <programme start="20261218150500 +0000" stop="20261218155900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261218160500 +0000" stop="20261218165900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261218171000 +0000" stop="20261218175900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261218182000 +0000" stop="20261218185900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261218191500 +0000" stop="20261218195900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261218200500 +0000" stop="20261218205900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261218211000 +0000" stop="20261218215900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261218221500 +0000" stop="20261218225900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261218230100 +0000" stop="20261218235900 +0000" channel="radiogilao">
+    <programme start="20261218200500 +0000" stop="20261218235900 +0000" channel="radiogilao">
         <title lang="pt">Noites Rádio</title>
     </programme>
     <programme start="20261219001000 +0000" stop="20261219065900 +0000" channel="radiogilao">
         <title lang="pt">Madrugadas Rádio</title>
     </programme>
-    <programme start="20261219071500 +0000" stop="20261219075900 +0000" channel="radiogilao">
+    <programme start="20261219071500 +0000" stop="20261219135900 +0000" channel="radiogilao">
         <title lang="pt">Manhãs Rádio</title>
     </programme>
-    <programme start="20261219081000 +0000" stop="20261219085900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs Rádio</title>
-    </programme>
-    <programme start="20261219091000 +0000" stop="20261219095900 +0000" channel="radiogilao">
-        <title lang="pt">Rádio Jovem</title>
-    </programme>
-    <programme start="20261219101000 +0000" stop="20261219105900 +0000" channel="radiogilao">
-        <title lang="pt">Rádio Jovem</title>
-    </programme>
-    <programme start="20261219110500 +0000" stop="20261219115900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs de Sábado</title>
-    </programme>
-    <programme start="20261219122000 +0000" stop="20261219125900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs de Sábado</title>
-    </programme>
-    <programme start="20261219131000 +0000" stop="20261219135900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Sábado</title>
-    </programme>
-    <programme start="20261219140500 +0000" stop="20261219145900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Sábado</title>
-    </programme>
-    <programme start="20261219150500 +0000" stop="20261219155900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Sábado</title>
-    </programme>
-    <programme start="20261219160500 +0000" stop="20261219165900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Sábado</title>
-    </programme>
-    <programme start="20261219171000 +0000" stop="20261219175900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Sábado</title>
-    </programme>
-    <programme start="20261219182000 +0000" stop="20261219185900 +0000" channel="radiogilao">
+    <programme start="20261219140500 +0000" stop="20261219195900 +0000" channel="radiogilao">
         <title lang="pt">Tardes Rádio</title>
     </programme>
-    <programme start="20261219191500 +0000" stop="20261219195900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261219200500 +0000" stop="20261219205900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261219211000 +0000" stop="20261219215900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261219221500 +0000" stop="20261219225900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261219230100 +0000" stop="20261219235900 +0000" channel="radiogilao">
+    <programme start="20261219200500 +0000" stop="20261219235900 +0000" channel="radiogilao">
         <title lang="pt">Noites Rádio</title>
     </programme>
     <programme start="20261220001000 +0000" stop="20261220065900 +0000" channel="radiogilao">
         <title lang="pt">Madrugadas Rádio</title>
     </programme>
-    <programme start="20261220071500 +0000" stop="20261220075900 +0000" channel="radiogilao">
+    <programme start="20261220071500 +0000" stop="20261220135900 +0000" channel="radiogilao">
         <title lang="pt">Manhãs Rádio</title>
     </programme>
-    <programme start="20261220081000 +0000" stop="20261220085900 +0000" channel="radiogilao">
-        <title lang="pt">Bom dia Algarve</title>
-    </programme>
-    <programme start="20261220091000 +0000" stop="20261220095900 +0000" channel="radiogilao">
-        <title lang="pt">Bom dia Algarve</title>
-    </programme>
-    <programme start="20261220101000 +0000" stop="20261220105900 +0000" channel="radiogilao">
-        <title lang="pt">Bom dia Algarve</title>
-    </programme>
-    <programme start="20261220110500 +0000" stop="20261220115900 +0000" channel="radiogilao">
-        <title lang="pt">Bom dia Algarve</title>
-    </programme>
-    <programme start="20261220122000 +0000" stop="20261220125900 +0000" channel="radiogilao">
-        <title lang="pt">Hora de Almoço</title>
-    </programme>
-    <programme start="20261220131000 +0000" stop="20261220135900 +0000" channel="radiogilao">
-        <title lang="pt">Hora de Almoço</title>
-    </programme>
-    <programme start="20261220140500 +0000" stop="20261220145900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Domingo</title>
-    </programme>
-    <programme start="20261220150500 +0000" stop="20261220155900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Domingo</title>
-    </programme>
-    <programme start="20261220160500 +0000" stop="20261220165900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Domingo</title>
-    </programme>
-    <programme start="20261220171000 +0000" stop="20261220175900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Domingo</title>
-    </programme>
-    <programme start="20261220182000 +0000" stop="20261220185900 +0000" channel="radiogilao">
+    <programme start="20261220140500 +0000" stop="20261220195900 +0000" channel="radiogilao">
         <title lang="pt">Tardes Rádio</title>
     </programme>
-    <programme start="20261220191500 +0000" stop="20261220195900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261220200500 +0000" stop="20261220205900 +0000" channel="radiogilao">
-        <title lang="pt">A Outra Voz</title>
-    </programme>
-    <programme start="20261220211000 +0000" stop="20261220215900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261220221500 +0000" stop="20261220225900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261220230100 +0000" stop="20261220235900 +0000" channel="radiogilao">
+    <programme start="20261220200500 +0000" stop="20261220235900 +0000" channel="radiogilao">
         <title lang="pt">Noites Rádio</title>
     </programme>
     <programme start="20261221001000 +0000" stop="20261221065900 +0000" channel="radiogilao">
         <title lang="pt">Madrugadas Rádio</title>
     </programme>
-    <programme start="20261221071500 +0000" stop="20261221075900 +0000" channel="radiogilao">
+    <programme start="20261221071500 +0000" stop="20261221135900 +0000" channel="radiogilao">
         <title lang="pt">Manhãs Rádio</title>
     </programme>
-    <programme start="20261221081000 +0000" stop="20261221085900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs Rádio</title>
-    </programme>
-    <programme start="20261221091000 +0000" stop="20261221095900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs Rádio</title>
-    </programme>
-    <programme start="20261221101000 +0000" stop="20261221105900 +0000" channel="radiogilao">
-        <title lang="pt">Haja Manhã</title>
-    </programme>
-    <programme start="20261221110500 +0000" stop="20261221115900 +0000" channel="radiogilao">
-        <title lang="pt">Haja Manhã</title>
-    </programme>
-    <programme start="20261221122000 +0000" stop="20261221125900 +0000" channel="radiogilao">
-        <title lang="pt">Música a Gosto</title>
-    </programme>
-    <programme start="20261221131000 +0000" stop="20261221135900 +0000" channel="radiogilao">
-        <title lang="pt">Hora de Almoço</title>
-    </programme>
-    <programme start="20261221140500 +0000" stop="20261221145900 +0000" channel="radiogilao">
+    <programme start="20261221140500 +0000" stop="20261221195900 +0000" channel="radiogilao">
         <title lang="pt">Tardes Rádio</title>
     </programme>
-    <programme start="20261221150500 +0000" stop="20261221155900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261221160500 +0000" stop="20261221165900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261221171000 +0000" stop="20261221175900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261221182000 +0000" stop="20261221185900 +0000" channel="radiogilao">
-        <title lang="pt">Do Lado de Cá</title>
-    </programme>
-    <programme start="20261221191500 +0000" stop="20261221195900 +0000" channel="radiogilao">
-        <title lang="pt">Do Lado de Cá</title>
-    </programme>
-    <programme start="20261221200500 +0000" stop="20261221205900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261221211000 +0000" stop="20261221215900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261221221000 +0000" stop="20261221225900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261221230100 +0000" stop="20261221235900 +0000" channel="radiogilao">
+    <programme start="20261221200500 +0000" stop="20261221235900 +0000" channel="radiogilao">
         <title lang="pt">Noites Rádio</title>
     </programme>
     <programme start="20261222001000 +0000" stop="20261222065900 +0000" channel="radiogilao">
         <title lang="pt">Madrugadas Rádio</title>
     </programme>
-    <programme start="20261222071500 +0000" stop="20261222075900 +0000" channel="radiogilao">
+    <programme start="20261222071500 +0000" stop="20261222135900 +0000" channel="radiogilao">
         <title lang="pt">Manhãs Rádio</title>
     </programme>
-    <programme start="20261222081000 +0000" stop="20261222085900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs Rádio</title>
-    </programme>
-    <programme start="20261222091000 +0000" stop="20261222095900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs Rádio</title>
-    </programme>
-    <programme start="20261222101000 +0000" stop="20261222105900 +0000" channel="radiogilao">
-        <title lang="pt">Haja Manhã</title>
-    </programme>
-    <programme start="20261222110500 +0000" stop="20261222115900 +0000" channel="radiogilao">
-        <title lang="pt">Haja Manhã</title>
-    </programme>
-    <programme start="20261222122000 +0000" stop="20261222125900 +0000" channel="radiogilao">
-        <title lang="pt">Música a Gosto</title>
-    </programme>
-    <programme start="20261222131000 +0000" stop="20261222135900 +0000" channel="radiogilao">
-        <title lang="pt">Hora de Almoço</title>
-    </programme>
-    <programme start="20261222140500 +0000" stop="20261222145900 +0000" channel="radiogilao">
+    <programme start="20261222140500 +0000" stop="20261222195900 +0000" channel="radiogilao">
         <title lang="pt">Tardes Rádio</title>
     </programme>
-    <programme start="20261222150500 +0000" stop="20261222155900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261222160500 +0000" stop="20261222165900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261222171000 +0000" stop="20261222175900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261222182000 +0000" stop="20261222185900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261222191500 +0000" stop="20261222195900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261222200500 +0000" stop="20261222205900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261222211000 +0000" stop="20261222215900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261222221500 +0000" stop="20261222225900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261222230100 +0000" stop="20261222235900 +0000" channel="radiogilao">
+    <programme start="20261222200500 +0000" stop="20261222235900 +0000" channel="radiogilao">
         <title lang="pt">Noites Rádio</title>
     </programme>
     <programme start="20261223001000 +0000" stop="20261223065900 +0000" channel="radiogilao">
         <title lang="pt">Madrugadas Rádio</title>
     </programme>
-    <programme start="20261223071500 +0000" stop="20261223075900 +0000" channel="radiogilao">
+    <programme start="20261223071500 +0000" stop="20261223135900 +0000" channel="radiogilao">
         <title lang="pt">Manhãs Rádio</title>
     </programme>
-    <programme start="20261223081000 +0000" stop="20261223085900 +0000" channel="radiogilao">
+    <programme start="20261223140500 +0000" stop="20261223195900 +0000" channel="radiogilao">
+        <title lang="pt">Tardes Rádio</title>
+    </programme>
+    <programme start="20261223200500 +0000" stop="20261223235900 +0000" channel="radiogilao">
+        <title lang="pt">Noites Rádio</title>
+    </programme>
+    <programme start="20261224001000 +0000" stop="20261224065900 +0000" channel="radiogilao">
+        <title lang="pt">Madrugadas Rádio</title>
+    </programme>
+    <programme start="20261224071500 +0000" stop="20261224135900 +0000" channel="radiogilao">
         <title lang="pt">Manhãs Rádio</title>
     </programme>
-    <programme start="20261223091000 +0000" stop="20261223095900 +0000" channel="radiogilao">
-        <title lang="pt">Manhãs Rádio</title>
-    </programme>
-    <programme start="20261223101000 +0000" stop="20261223105900 +0000" channel="radiogilao">
-        <title lang="pt">Haja Manhã</title>
-    </programme>
-    <programme start="20261223110500 +0000" stop="20261223115900 +0000" channel="radiogilao">
-        <title lang="pt">Haja Manhã</title>
-    </programme>
-    <programme start="20261223122000 +0000" stop="20261223125900 +0000" channel="radiogilao">
-        <title lang="pt">Música a Gosto</title>
-    </programme>
-    <programme start="20261223131000 +0000" stop="20261223135900 +0000" channel="radiogilao">
-        <title lang="pt">Hora de Almoço</title>
-    </programme>
-    <programme start="20261223140500 +0000" stop="20261223145900 +0000" channel="radiogilao">
+    <programme start="20261224140500 +0000" stop="20261224195900 +0000" channel="radiogilao">
         <title lang="pt">Tardes Rádio</title>
     </programme>
-    <programme start="20261223150500 +0000" stop="20261223155900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261223160500 +0000" stop="20261223165900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261223171000 +0000" stop="20261223175900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261223182000 +0000" stop="20261223185900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261223191500 +0000" stop="20261223195900 +0000" channel="radiogilao">
-        <title lang="pt">Tardes Rádio</title>
-    </programme>
-    <programme start="20261223200500 +0000" stop="20261223205900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261223211000 +0000" stop="20261223215900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261223221500 +0000" stop="20261223225900 +0000" channel="radiogilao">
-        <title lang="pt">Noites Rádio</title>
-    </programme>
-    <programme start="20261223230100 +0000" stop="20261223235900 +0000" channel="radiogilao">
+    <programme start="20261224200500 +0000" stop="20261224235900 +0000" channel="radiogilao">
         <title lang="pt">Noites Rádio</title>
     </programme>
 </tv>
