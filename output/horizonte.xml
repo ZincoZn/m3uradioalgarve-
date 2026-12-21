@@ -5,42 +5,6 @@
         <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/radiohorizonte.png"/>
     </channel>
 
-    <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="radiohorizonte">
-        <title lang="pt">Dance Connections</title>
-    </programme>
-    <programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="radiohorizonte">
-        <title lang="pt">Dance Connections</title>
-    </programme>
-    <programme start="20261220020000 +0000" stop="20261220030000 +0000" channel="radiohorizonte">
-        <title lang="pt">Vibesound Radio Show</title>
-    </programme>
-    <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="radiohorizonte">
-        <title lang="pt">Deep & Soul (REP)</title>
-    </programme>
-    <programme start="20261220040000 +0000" stop="20261220050000 +0000" channel="radiohorizonte">
-        <title lang="pt">In Stereo (REP)</title>
-    </programme>
-    <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="radiohorizonte">
-        <title lang="pt">Urbana Radio Show</title>
-    </programme>
-    <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="radiohorizonte">
-        <title lang="pt">100% Nacional</title>
-    </programme>
-    <programme start="20261220070000 +0000" stop="20261220100000 +0000" channel="radiohorizonte">
-        <title lang="pt">A Linha do Horizonte</title>
-    </programme>
-    <programme start="20261220100000 +0000" stop="20261220210000 +0000" channel="radiohorizonte">
-        <title lang="pt">Horizonte Non Stop</title>
-    </programme>
-    <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="radiohorizonte">
-        <title lang="pt">Dancetaria</title>
-    </programme>
-    <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="radiohorizonte">
-        <title lang="pt">Remember Dance</title>
-    </programme>
-    <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="radiohorizonte">
-        <title lang="pt">Fresh Beats</title>
-    </programme>
     <programme start="20261221000000 +0000" stop="20261221050000 +0000" channel="radiohorizonte">
         <title lang="pt">Horizonte Dance Factory</title>
     </programme>
@@ -235,5 +199,41 @@
     </programme>
     <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="radiohorizonte">
         <title lang="pt">Projeto Global</title>
+    </programme>
+    <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="radiohorizonte">
+        <title lang="pt">Dance Connections</title>
+    </programme>
+    <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="radiohorizonte">
+        <title lang="pt">Dance Connections</title>
+    </programme>
+    <programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="radiohorizonte">
+        <title lang="pt">Vibesound Radio Show</title>
+    </programme>
+    <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="radiohorizonte">
+        <title lang="pt">Deep & Soul (REP)</title>
+    </programme>
+    <programme start="20261227040000 +0000" stop="20261227050000 +0000" channel="radiohorizonte">
+        <title lang="pt">In Stereo (REP)</title>
+    </programme>
+    <programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="radiohorizonte">
+        <title lang="pt">Urbana Radio Show</title>
+    </programme>
+    <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="radiohorizonte">
+        <title lang="pt">100% Nacional</title>
+    </programme>
+    <programme start="20261227070000 +0000" stop="20261227100000 +0000" channel="radiohorizonte">
+        <title lang="pt">A Linha do Horizonte</title>
+    </programme>
+    <programme start="20261227100000 +0000" stop="20261227210000 +0000" channel="radiohorizonte">
+        <title lang="pt">Horizonte Non Stop</title>
+    </programme>
+    <programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="radiohorizonte">
+        <title lang="pt">Dancetaria</title>
+    </programme>
+    <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="radiohorizonte">
+        <title lang="pt">Remember Dance</title>
+    </programme>
+    <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="radiohorizonte">
+        <title lang="pt">Fresh Beats</title>
     </programme>
 </tv>
