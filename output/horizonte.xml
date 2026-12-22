@@ -5,30 +5,6 @@
         <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/radiohorizonte.png"/>
     </channel>
 
-    <programme start="20261221000000 +0000" stop="20261221050000 +0000" channel="radiohorizonte">
-        <title lang="pt">Horizonte Dance Factory</title>
-    </programme>
-    <programme start="20261221050000 +0000" stop="20261221070000 +0000" channel="radiohorizonte">
-        <title lang="pt">100% Nacional</title>
-    </programme>
-    <programme start="20261221070000 +0000" stop="20261221100000 +0000" channel="radiohorizonte">
-        <title lang="pt">A Linha do Horizonte</title>
-    </programme>
-    <programme start="20261221100000 +0000" stop="20261221130000 +0000" channel="radiohorizonte">
-        <title lang="pt">As Manhãs da Horizonte</title>
-    </programme>
-    <programme start="20261221130000 +0000" stop="20261221200000 +0000" channel="radiohorizonte">
-        <title lang="pt">Horizonte Non Stop</title>
-    </programme>
-    <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="radiohorizonte">
-        <title lang="pt">Soundtrip</title>
-    </programme>
-    <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="radiohorizonte">
-        <title lang="pt">Horizonte Non Stop</title>
-    </programme>
-    <programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="radiohorizonte">
-        <title lang="pt">Do outro Lado do FM</title>
-    </programme>
     <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="radiohorizonte">
         <title lang="pt">We Love House Music</title>
     </programme>
@@ -235,5 +211,29 @@
     </programme>
     <programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="radiohorizonte">
         <title lang="pt">Fresh Beats</title>
+    </programme>
+    <programme start="20261228000000 +0000" stop="20261228050000 +0000" channel="radiohorizonte">
+        <title lang="pt">Horizonte Dance Factory</title>
+    </programme>
+    <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="radiohorizonte">
+        <title lang="pt">100% Nacional</title>
+    </programme>
+    <programme start="20261228070000 +0000" stop="20261228100000 +0000" channel="radiohorizonte">
+        <title lang="pt">A Linha do Horizonte</title>
+    </programme>
+    <programme start="20261228100000 +0000" stop="20261228130000 +0000" channel="radiohorizonte">
+        <title lang="pt">As Manhãs da Horizonte</title>
+    </programme>
+    <programme start="20261228130000 +0000" stop="20261228200000 +0000" channel="radiohorizonte">
+        <title lang="pt">Horizonte Non Stop</title>
+    </programme>
+    <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="radiohorizonte">
+        <title lang="pt">Soundtrip</title>
+    </programme>
+    <programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="radiohorizonte">
+        <title lang="pt">Horizonte Non Stop</title>
+    </programme>
+    <programme start="20261228220000 +0000" stop="20261229000000 +0000" channel="radiohorizonte">
+        <title lang="pt">Do outro Lado do FM</title>
     </programme>
 </tv>
