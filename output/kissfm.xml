@@ -5,12 +5,6 @@
         <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/kissfm.algarve.png"/>
     </channel>
 
-    <programme start="20261226000000 +0000" stop="20261226080000 +0000" channel="kissfm.algarve">
-        <title lang="pt">KISS Night Music</title>
-    </programme>
-    <programme start="20261226080000 +0000" stop="20261227000000 +0000" channel="kissfm.algarve">
-        <title lang="pt">Solid Gold Sunday / Weekend Shows</title>
-    </programme>
     <programme start="20261227000000 +0000" stop="20261227080000 +0000" channel="kissfm.algarve">
         <title lang="pt">KISS Night Music</title>
     </programme>
@@ -91,5 +85,11 @@
     </programme>
     <programme start="20270101200000 +0000" stop="20270102000000 +0000" channel="kissfm.algarve">
         <title lang="pt">KISS Evening & Dance Show</title>
+    </programme>
+    <programme start="20270102000000 +0000" stop="20270102080000 +0000" channel="kissfm.algarve">
+        <title lang="pt">KISS Night Music</title>
+    </programme>
+    <programme start="20270102080000 +0000" stop="20270103000000 +0000" channel="kissfm.algarve">
+        <title lang="pt">Solid Gold Sunday / Weekend Shows</title>
     </programme>
 </tv>
