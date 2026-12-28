@@ -5,54 +5,6 @@
         <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/radioportimao.png"/>
     </channel>
 
-    <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="radioportimao">
-        <title lang="pt">DJ ULISSE DAPA</title>
-    </programme>
-    <programme start="20261227010000 +0000" stop="20261227070000 +0000" channel="radioportimao">
-        <title lang="pt">MÚSICA NO CORAÇÃO</title>
-    </programme>
-    <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="radioportimao">
-        <title lang="pt">DELAY</title>
-    </programme>
-    <programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="radioportimao">
-        <title lang="pt">NOTICIAS</title>
-    </programme>
-    <programme start="20261227090000 +0000" stop="20261227120600 +0000" channel="radioportimao">
-        <title lang="pt">OS REIS DO ROCK</title>
-    </programme>
-    <programme start="20261227120600 +0000" stop="20261227123000 +0000" channel="radioportimao">
-        <title lang="pt">REFLEXÕES</title>
-    </programme>
-    <programme start="20261227123000 +0000" stop="20261227124000 +0000" channel="radioportimao">
-        <title lang="pt">ALMANAQUE</title>
-    </programme>
-    <programme start="20261227124000 +0000" stop="20261227130000 +0000" channel="radioportimao">
-        <title lang="pt">AS CRÓNICAS DA ISABEL</title>
-    </programme>
-    <programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="radioportimao">
-        <title lang="pt">POP NACIONAL</title>
-    </programme>
-    <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="radioportimao">
-        <title lang="pt">NOTICIAS</title>
-    </programme>
-    <programme start="20261227150000 +0000" stop="20261227161500 +0000" channel="radioportimao">
-        <title lang="pt">PURO EXTENSO</title>
-    </programme>
-    <programme start="20261227161500 +0000" stop="20261227170000 +0000" channel="radioportimao">
-        <title lang="pt">COMPACT MUSIC</title>
-    </programme>
-    <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="radioportimao">
-        <title lang="pt">HORA DO BRASIL</title>
-    </programme>
-    <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="radioportimao">
-        <title lang="pt">PISTA DE DANÇA KIZOMBA</title>
-    </programme>
-    <programme start="20261227190000 +0000" stop="20261228190000 +0000" channel="radioportimao">
-        <title lang="pt">NOTICIAS</title>
-    </programme>
-    <programme start="20261227190000 +0000" stop="20261228000000 +0000" channel="radioportimao">
-        <title lang="pt">ANOS 80/90</title>
-    </programme>
     <programme start="20261228000000 +0000" stop="20261228050000 +0000" channel="radioportimao">
         <title lang="pt">PLAYLIST OLP POP</title>
     </programme>
@@ -601,5 +553,53 @@
     </programme>
     <programme start="20270102210000 +0000" stop="20270103000000 +0000" channel="radioportimao">
         <title lang="pt">CONVERSAS À MESA (PENÚLTIMOS</title>
+    </programme>
+    <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="radioportimao">
+        <title lang="pt">DJ ULISSE DAPA</title>
+    </programme>
+    <programme start="20270103010000 +0000" stop="20270103070000 +0000" channel="radioportimao">
+        <title lang="pt">MÚSICA NO CORAÇÃO</title>
+    </programme>
+    <programme start="20270103070000 +0000" stop="20270103080000 +0000" channel="radioportimao">
+        <title lang="pt">DELAY</title>
+    </programme>
+    <programme start="20270103080000 +0000" stop="20270103090000 +0000" channel="radioportimao">
+        <title lang="pt">NOTICIAS</title>
+    </programme>
+    <programme start="20270103090000 +0000" stop="20270103120600 +0000" channel="radioportimao">
+        <title lang="pt">OS REIS DO ROCK</title>
+    </programme>
+    <programme start="20270103120600 +0000" stop="20270103123000 +0000" channel="radioportimao">
+        <title lang="pt">REFLEXÕES</title>
+    </programme>
+    <programme start="20270103123000 +0000" stop="20270103124000 +0000" channel="radioportimao">
+        <title lang="pt">ALMANAQUE</title>
+    </programme>
+    <programme start="20270103124000 +0000" stop="20270103130000 +0000" channel="radioportimao">
+        <title lang="pt">AS CRÓNICAS DA ISABEL</title>
+    </programme>
+    <programme start="20270103130000 +0000" stop="20270103140000 +0000" channel="radioportimao">
+        <title lang="pt">POP NACIONAL</title>
+    </programme>
+    <programme start="20270103140000 +0000" stop="20270103150000 +0000" channel="radioportimao">
+        <title lang="pt">NOTICIAS</title>
+    </programme>
+    <programme start="20270103150000 +0000" stop="20270103161500 +0000" channel="radioportimao">
+        <title lang="pt">PURO EXTENSO</title>
+    </programme>
+    <programme start="20270103161500 +0000" stop="20270103170000 +0000" channel="radioportimao">
+        <title lang="pt">COMPACT MUSIC</title>
+    </programme>
+    <programme start="20270103170000 +0000" stop="20270103180000 +0000" channel="radioportimao">
+        <title lang="pt">HORA DO BRASIL</title>
+    </programme>
+    <programme start="20270103180000 +0000" stop="20270103190000 +0000" channel="radioportimao">
+        <title lang="pt">PISTA DE DANÇA KIZOMBA</title>
+    </programme>
+    <programme start="20270103190000 +0000" stop="20270104190000 +0000" channel="radioportimao">
+        <title lang="pt">NOTICIAS</title>
+    </programme>
+    <programme start="20270103190000 +0000" stop="20270104000000 +0000" channel="radioportimao">
+        <title lang="pt">ANOS 80/90</title>
     </programme>
 </tv>
