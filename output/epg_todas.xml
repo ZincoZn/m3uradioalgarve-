@@ -40,21 +40,6 @@
     <display-name>Rádio Vicentina FM</display-name>
     <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/radiovecintina.jpeg"/>
   </channel>
-  <programme start="20270101000000 +0000" stop="20270101080000 +0000" channel="kissfm.algarve">
-    <title lang="pt">KISS Night Music</title>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101120000 +0000" channel="kissfm.algarve">
-    <title lang="pt">Breakfast Show with Si Frater</title>
-  </programme>
-  <programme start="20270101120000 +0000" stop="20270101160000 +0000" channel="kissfm.algarve">
-    <title lang="pt">KISS Afternoon</title>
-  </programme>
-  <programme start="20270101160000 +0000" stop="20270101200000 +0000" channel="kissfm.algarve">
-    <title lang="pt">Drive Time with Mark Sebastian</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270102000000 +0000" channel="kissfm.algarve">
-    <title lang="pt">KISS Evening &amp; Dance Show</title>
-  </programme>
   <programme start="20270102000000 +0000" stop="20270102080000 +0000" channel="kissfm.algarve">
     <title lang="pt">KISS Night Music</title>
   </programme>
@@ -127,41 +112,20 @@
   <programme start="20270107200000 +0000" stop="20270108000000 +0000" channel="kissfm.algarve">
     <title lang="pt">KISS Evening &amp; Dance Show</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101020000 +0000" channel="rua.fm">
-    <title lang="pt">Espaço Zion</title>
+  <programme start="20270108000000 +0000" stop="20270108080000 +0000" channel="kissfm.algarve">
+    <title lang="pt">KISS Night Music</title>
   </programme>
-  <programme start="20270101020000 +0000" stop="20270101080000 +0000" channel="rua.fm">
-    <title lang="pt">Ilha de Faro</title>
+  <programme start="20270108080000 +0000" stop="20270108120000 +0000" channel="kissfm.algarve">
+    <title lang="pt">Breakfast Show with Si Frater</title>
   </programme>
-  <programme start="20270101080000 +0000" stop="20270101081500 +0000" channel="rua.fm">
-    <title lang="pt">Café Duplo</title>
+  <programme start="20270108120000 +0000" stop="20270108160000 +0000" channel="kissfm.algarve">
+    <title lang="pt">KISS Afternoon</title>
   </programme>
-  <programme start="20270101081500 +0000" stop="20270101084500 +0000" channel="rua.fm">
-    <title lang="pt">Faro em Foco</title>
+  <programme start="20270108160000 +0000" stop="20270108200000 +0000" channel="kissfm.algarve">
+    <title lang="pt">Drive Time with Mark Sebastian</title>
   </programme>
-  <programme start="20270101084500 +0000" stop="20270101170000 +0000" channel="rua.fm">
-    <title lang="pt">P de Poesia</title>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101181500 +0000" channel="rua.fm">
-    <title lang="pt">Sentido Obrigatório</title>
-  </programme>
-  <programme start="20270101181500 +0000" stop="20270101184500 +0000" channel="rua.fm">
-    <title lang="pt">Faro em Foco</title>
-  </programme>
-  <programme start="20270101184500 +0000" stop="20270101190000 +0000" channel="rua.fm">
-    <title lang="pt">Exercício e Dor</title>
-  </programme>
-  <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="rua.fm">
-    <title lang="pt">Grande Auditório</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="rua.fm">
-    <title lang="pt">Rua 80</title>
-  </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="rua.fm">
-    <title lang="pt">Soluçar dos Esquecidos</title>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="rua.fm">
-    <title lang="pt">Reis do Rock</title>
+  <programme start="20270108200000 +0000" stop="20270109000000 +0000" channel="kissfm.algarve">
+    <title lang="pt">KISS Evening &amp; Dance Show</title>
   </programme>
   <programme start="20270104000000 +0000" stop="20270104020000 +0000" channel="rua.fm">
     <title lang="pt">Espaço Zion</title>
@@ -307,104 +271,41 @@
   <programme start="20270107230000 +0000" stop="20270108000000 +0000" channel="rua.fm">
     <title lang="pt">Reis do Rock</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101050000 +0000" channel="radioportimao">
-    <title lang="pt">PLAYLIST OLP POP</title>
+  <programme start="20270108000000 +0000" stop="20270108020000 +0000" channel="rua.fm">
+    <title lang="pt">Espaço Zion</title>
   </programme>
-  <programme start="20270101050000 +0000" stop="20270101080000 +0000" channel="radioportimao">
-    <title lang="pt">MUSICA NO CORAÇÃO</title>
+  <programme start="20270108020000 +0000" stop="20270108080000 +0000" channel="rua.fm">
+    <title lang="pt">Ilha de Faro</title>
   </programme>
-  <programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="radioportimao">
-    <title lang="pt">INFORMAÇÃO</title>
+  <programme start="20270108080000 +0000" stop="20270108081500 +0000" channel="rua.fm">
+    <title lang="pt">Café Duplo</title>
   </programme>
-  <programme start="20270101083000 +0000" stop="20270101100000 +0000" channel="radioportimao">
-    <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
+  <programme start="20270108081500 +0000" stop="20270108084500 +0000" channel="rua.fm">
+    <title lang="pt">Faro em Foco</title>
   </programme>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="radioportimao">
-    <title lang="pt">CAFÉ &amp; COMPANHIA</title>
+  <programme start="20270108084500 +0000" stop="20270108170000 +0000" channel="rua.fm">
+    <title lang="pt">P de Poesia</title>
   </programme>
-  <programme start="20270101103000 +0000" stop="20270102103000 +0000" channel="radioportimao">
-    <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
+  <programme start="20270108170000 +0000" stop="20270108181500 +0000" channel="rua.fm">
+    <title lang="pt">Sentido Obrigatório</title>
   </programme>
-  <programme start="20270101103000 +0000" stop="20270101103500 +0000" channel="radioportimao">
-    <title lang="pt">UMA MÚSICA PARA A MESA DO CANTO (6ª FEIRA)</title>
+  <programme start="20270108181500 +0000" stop="20270108184500 +0000" channel="rua.fm">
+    <title lang="pt">Faro em Foco</title>
   </programme>
-  <programme start="20270101103500 +0000" stop="20270101104000 +0000" channel="radioportimao">
-    <title lang="pt">ALMANAQUE</title>
+  <programme start="20270108184500 +0000" stop="20270108190000 +0000" channel="rua.fm">
+    <title lang="pt">Exercício e Dor</title>
   </programme>
-  <programme start="20270101104000 +0000" stop="20270101113000 +0000" channel="radioportimao">
-    <title lang="pt">DESTAQUES DA IMPRENSA REGIONAL (5ª FEIRA)</title>
+  <programme start="20270108190000 +0000" stop="20270108200000 +0000" channel="rua.fm">
+    <title lang="pt">Grande Auditório</title>
   </programme>
-  <programme start="20270101113000 +0000" stop="20270102113000 +0000" channel="radioportimao">
-    <title lang="pt">CELEBRIDADES INTERNACIONAIS (6ª FEIRA)</title>
+  <programme start="20270108200000 +0000" stop="20270108210000 +0000" channel="rua.fm">
+    <title lang="pt">Rua 80</title>
   </programme>
-  <programme start="20270101113000 +0000" stop="20270101123000 +0000" channel="radioportimao">
-    <title lang="pt">REFLEXÕES DE FÁBIO FERNANDES (5ª FEIRA)</title>
+  <programme start="20270108210000 +0000" stop="20270108230000 +0000" channel="rua.fm">
+    <title lang="pt">Soluçar dos Esquecidos</title>
   </programme>
-  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="radioportimao">
-    <title lang="pt">PARODIANTES DE LISBOA</title>
-  </programme>
-  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="radioportimao">
-    <title lang="pt">INTERVALO</title>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270102140000 +0000" channel="radioportimao">
-    <title lang="pt">INFORMAÇÃO</title>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270102140000 +0000" channel="radioportimao">
-    <title lang="pt">100 PALAVRAS – GRATO (</title>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270102140000 +0000" channel="radioportimao">
-    <title lang="pt">ENTRE NOTAS DE MÚSICA (3ª, 5ª E 6ª FEIRA)</title>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="radioportimao">
-    <title lang="pt">PROGRAMA KARRANCA (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101163000 +0000" channel="radioportimao">
-    <title lang="pt">UM CERTO ORIENTE (</title>
-  </programme>
-  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="radioportimao">
-    <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270102170000 +0000" channel="radioportimao">
-    <title lang="pt">HORA DO BRASIL</title>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="radioportimao">
-    <title lang="pt">FADO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270101173000 +0000" stop="20270102173000 +0000" channel="radioportimao">
-    <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="radioportimao">
-    <title lang="pt">REFLEXÓES DE FÁBIO FERNANDES (5ª FEIRA)</title>
-  </programme>
-  <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="radioportimao">
-    <title lang="pt">SUPER KIZOMBA</title>
-  </programme>
-  <programme start="20270101190000 +0000" stop="20270101190500 +0000" channel="radioportimao">
-    <title lang="pt">INFORMAÇÃO</title>
-  </programme>
-  <programme start="20270101190500 +0000" stop="20270101193000 +0000" channel="radioportimao">
-    <title lang="pt">ANOS 80/90</title>
-  </programme>
-  <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="radioportimao">
-    <title lang="pt">PARODIANTES DE LISBOA</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270102200000 +0000" channel="radioportimao">
-    <title lang="pt">NO OUTRO LADO DO FM (</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="radioportimao">
-    <title lang="pt">PONTO DE ENCONTRO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270101210000 +0000" stop="20270102210000 +0000" channel="radioportimao">
-    <title lang="pt">NOVOS VALORES (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="radioportimao">
-    <title lang="pt">CIDADE+ (5ª FEIRA)</title>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="radioportimao">
-    <title lang="pt">AB PLAY (</title>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="radioportimao">
-    <title lang="pt">CASCAIS GARAGE (3ª FEIRA)</title>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="rua.fm">
+    <title lang="pt">Reis do Rock</title>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="radioportimao">
     <title lang="pt">CASSETRO IN THE MIX</title>
@@ -416,7 +317,7 @@
     <title lang="pt">MÚSICA NO CORAÇÃO</title>
   </programme>
   <programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="radioportimao">
-    <title lang="pt">NOTICIAS</title>
+    <title lang="pt">NOTÍCIAS</title>
   </programme>
   <programme start="20270102083000 +0000" stop="20270102100000 +0000" channel="radioportimao">
     <title lang="pt">PRAZERES INTERROMPIDOS</title>
@@ -434,12 +335,9 @@
     <title lang="pt">AS CRÓNICAS DA ISABEL</title>
   </programme>
   <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="radioportimao">
-    <title lang="pt">NOTICIAS</title>
+    <title lang="pt">NOTÍCIAS</title>
   </programme>
-  <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="radioportimao">
-    <title lang="pt">AB PLAY</title>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="radioportimao">
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="radioportimao">
     <title lang="pt">AB PLAY</title>
   </programme>
   <programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="radioportimao">
@@ -449,7 +347,7 @@
     <title lang="pt">TOP 10 KIZOMBA</title>
   </programme>
   <programme start="20270102190000 +0000" stop="20270102191000 +0000" channel="radioportimao">
-    <title lang="pt">NOTICIAS</title>
+    <title lang="pt">NOTÍCIAS</title>
   </programme>
   <programme start="20270102191000 +0000" stop="20270102200000 +0000" channel="radioportimao">
     <title lang="pt">ANOS 80/90</title>
@@ -457,8 +355,11 @@
   <programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="radioportimao">
     <title lang="pt">UM CERTO ORIENTE</title>
   </programme>
-  <programme start="20270102210000 +0000" stop="20270103000000 +0000" channel="radioportimao">
-    <title lang="pt">CONVERSAS À MESA (PENÚLTIMOS</title>
+  <programme start="20270102210000 +0000" stop="20270102230000 +0000" channel="radioportimao">
+    <title lang="pt">CONVERSAS À MESA / ESPAÇO CULTURAL</title>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="radioportimao">
+    <title lang="pt">A QUEDA DOS ANJOS</title>
   </programme>
   <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="radioportimao">
     <title lang="pt">DJ ULISSE DAPA</title>
@@ -470,7 +371,7 @@
     <title lang="pt">DELAY</title>
   </programme>
   <programme start="20270103080000 +0000" stop="20270103090000 +0000" channel="radioportimao">
-    <title lang="pt">NOTICIAS</title>
+    <title lang="pt">NOTÍCIAS</title>
   </programme>
   <programme start="20270103090000 +0000" stop="20270103120600 +0000" channel="radioportimao">
     <title lang="pt">OS REIS DO ROCK</title>
@@ -488,7 +389,7 @@
     <title lang="pt">POP NACIONAL</title>
   </programme>
   <programme start="20270103140000 +0000" stop="20270103150000 +0000" channel="radioportimao">
-    <title lang="pt">NOTICIAS</title>
+    <title lang="pt">NOTÍCIAS</title>
   </programme>
   <programme start="20270103150000 +0000" stop="20270103161500 +0000" channel="radioportimao">
     <title lang="pt">PURO EXTENSO</title>
@@ -502,44 +403,23 @@
   <programme start="20270103180000 +0000" stop="20270103190000 +0000" channel="radioportimao">
     <title lang="pt">PISTA DE DANÇA KIZOMBA</title>
   </programme>
-  <programme start="20270103190000 +0000" stop="20270104190000 +0000" channel="radioportimao">
-    <title lang="pt">NOTICIAS</title>
+  <programme start="20270103190000 +0000" stop="20270103200000 +0000" channel="radioportimao">
+    <title lang="pt">NOTÍCIAS / ANOS 80/90</title>
   </programme>
-  <programme start="20270103190000 +0000" stop="20270104000000 +0000" channel="radioportimao">
-    <title lang="pt">ANOS 80/90</title>
+  <programme start="20270103200000 +0000" stop="20270104000000 +0000" channel="radioportimao">
+    <title lang="pt">LUSITANIA EXPRESSO</title>
   </programme>
   <programme start="20270104000000 +0000" stop="20270104050000 +0000" channel="radioportimao">
     <title lang="pt">PLAYLIST OLP POP</title>
   </programme>
   <programme start="20270104050000 +0000" stop="20270104080000 +0000" channel="radioportimao">
-    <title lang="pt">MUSICA NO CORAÇÃO</title>
+    <title lang="pt">MÚSICA NO CORAÇÃO</title>
   </programme>
   <programme start="20270104080000 +0000" stop="20270104083000 +0000" channel="radioportimao">
     <title lang="pt">INFORMAÇÃO</title>
   </programme>
-  <programme start="20270104083000 +0000" stop="20270104100000 +0000" channel="radioportimao">
-    <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
-  </programme>
-  <programme start="20270104100000 +0000" stop="20270104103000 +0000" channel="radioportimao">
+  <programme start="20270104100000 +0000" stop="20270104123000 +0000" channel="radioportimao">
     <title lang="pt">CAFÉ &amp; COMPANHIA</title>
-  </programme>
-  <programme start="20270104103000 +0000" stop="20270105103000 +0000" channel="radioportimao">
-    <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270104103000 +0000" stop="20270104103500 +0000" channel="radioportimao">
-    <title lang="pt">UMA MÚSICA PARA A MESA DO CANTO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270104103500 +0000" stop="20270104104000 +0000" channel="radioportimao">
-    <title lang="pt">ALMANAQUE</title>
-  </programme>
-  <programme start="20270104104000 +0000" stop="20270104113000 +0000" channel="radioportimao">
-    <title lang="pt">DESTAQUES DA IMPRENSA REGIONAL (5ª FEIRA)</title>
-  </programme>
-  <programme start="20270104113000 +0000" stop="20270105113000 +0000" channel="radioportimao">
-    <title lang="pt">CELEBRIDADES INTERNACIONAIS (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270104113000 +0000" stop="20270104123000 +0000" channel="radioportimao">
-    <title lang="pt">REFLEXÕES DE FÁBIO FERNANDES (5ª FEIRA)</title>
   </programme>
   <programme start="20270104123000 +0000" stop="20270104130000 +0000" channel="radioportimao">
     <title lang="pt">PARODIANTES DE LISBOA</title>
@@ -547,35 +427,14 @@
   <programme start="20270104130000 +0000" stop="20270104140000 +0000" channel="radioportimao">
     <title lang="pt">INTERVALO</title>
   </programme>
-  <programme start="20270104140000 +0000" stop="20270105140000 +0000" channel="radioportimao">
-    <title lang="pt">INFORMAÇÃO</title>
-  </programme>
-  <programme start="20270104140000 +0000" stop="20270105140000 +0000" channel="radioportimao">
-    <title lang="pt">100 PALAVRAS – GRATO (</title>
-  </programme>
-  <programme start="20270104140000 +0000" stop="20270105140000 +0000" channel="radioportimao">
-    <title lang="pt">ENTRE NOTAS DE MÚSICA (3ª, 5ª E 6ª FEIRA)</title>
-  </programme>
   <programme start="20270104140000 +0000" stop="20270104150000 +0000" channel="radioportimao">
-    <title lang="pt">PROGRAMA KARRANCA (4ª FEIRA)</title>
+    <title lang="pt">INFORMAÇÃO / ESPAÇO REGIONAL</title>
   </programme>
-  <programme start="20270104150000 +0000" stop="20270104163000 +0000" channel="radioportimao">
-    <title lang="pt">UM CERTO ORIENTE (</title>
+  <programme start="20270104150000 +0000" stop="20270104170000 +0000" channel="radioportimao">
+    <title lang="pt">PROGRAMAÇÃO DA TARDE</title>
   </programme>
-  <programme start="20270104163000 +0000" stop="20270104170000 +0000" channel="radioportimao">
-    <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
-  </programme>
-  <programme start="20270104170000 +0000" stop="20270105170000 +0000" channel="radioportimao">
-    <title lang="pt">HORA DO BRASIL</title>
-  </programme>
-  <programme start="20270104170000 +0000" stop="20270104173000 +0000" channel="radioportimao">
-    <title lang="pt">FADO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270104173000 +0000" stop="20270105173000 +0000" channel="radioportimao">
-    <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270104173000 +0000" stop="20270104180000 +0000" channel="radioportimao">
-    <title lang="pt">REFLEXÓES DE FÁBIO FERNANDES (5ª FEIRA)</title>
+  <programme start="20270104170000 +0000" stop="20270104180000 +0000" channel="radioportimao">
+    <title lang="pt">HORA DO BRASIL / FADO</title>
   </programme>
   <programme start="20270104180000 +0000" stop="20270104190000 +0000" channel="radioportimao">
     <title lang="pt">SUPER KIZOMBA</title>
@@ -589,56 +448,23 @@
   <programme start="20270104193000 +0000" stop="20270104200000 +0000" channel="radioportimao">
     <title lang="pt">PARODIANTES DE LISBOA</title>
   </programme>
-  <programme start="20270104200000 +0000" stop="20270105200000 +0000" channel="radioportimao">
-    <title lang="pt">NO OUTRO LADO DO FM (</title>
-  </programme>
-  <programme start="20270104200000 +0000" stop="20270104210000 +0000" channel="radioportimao">
-    <title lang="pt">PONTO DE ENCONTRO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270104210000 +0000" stop="20270105210000 +0000" channel="radioportimao">
-    <title lang="pt">NOVOS VALORES (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270104210000 +0000" stop="20270104220000 +0000" channel="radioportimao">
-    <title lang="pt">CIDADE+ (5ª FEIRA)</title>
-  </programme>
-  <programme start="20270104220000 +0000" stop="20270104230000 +0000" channel="radioportimao">
-    <title lang="pt">AB PLAY (</title>
-  </programme>
-  <programme start="20270104230000 +0000" stop="20270105000000 +0000" channel="radioportimao">
-    <title lang="pt">CASCAIS GARAGE (3ª FEIRA)</title>
+  <programme start="20270104200000 +0000" stop="20270105000000 +0000" channel="radioportimao">
+    <title lang="pt">PROGRAMAÇÃO NOCTURNA</title>
   </programme>
   <programme start="20270105000000 +0000" stop="20270105050000 +0000" channel="radioportimao">
     <title lang="pt">PLAYLIST OLP POP</title>
   </programme>
   <programme start="20270105050000 +0000" stop="20270105080000 +0000" channel="radioportimao">
-    <title lang="pt">MUSICA NO CORAÇÃO</title>
+    <title lang="pt">MÚSICA NO CORAÇÃO</title>
   </programme>
   <programme start="20270105080000 +0000" stop="20270105083000 +0000" channel="radioportimao">
     <title lang="pt">INFORMAÇÃO</title>
   </programme>
   <programme start="20270105083000 +0000" stop="20270105100000 +0000" channel="radioportimao">
-    <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
+    <title lang="pt">PRAZERES INTERROMPIDOS</title>
   </programme>
-  <programme start="20270105100000 +0000" stop="20270105103000 +0000" channel="radioportimao">
+  <programme start="20270105100000 +0000" stop="20270105123000 +0000" channel="radioportimao">
     <title lang="pt">CAFÉ &amp; COMPANHIA</title>
-  </programme>
-  <programme start="20270105103000 +0000" stop="20270106103000 +0000" channel="radioportimao">
-    <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270105103000 +0000" stop="20270105103500 +0000" channel="radioportimao">
-    <title lang="pt">UMA MÚSICA PARA A MESA DO CANTO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270105103500 +0000" stop="20270105104000 +0000" channel="radioportimao">
-    <title lang="pt">ALMANAQUE</title>
-  </programme>
-  <programme start="20270105104000 +0000" stop="20270105113000 +0000" channel="radioportimao">
-    <title lang="pt">DESTAQUES DA IMPRENSA REGIONAL (5ª FEIRA)</title>
-  </programme>
-  <programme start="20270105113000 +0000" stop="20270106113000 +0000" channel="radioportimao">
-    <title lang="pt">CELEBRIDADES INTERNACIONAIS (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270105113000 +0000" stop="20270105123000 +0000" channel="radioportimao">
-    <title lang="pt">REFLEXÕES DE FÁBIO FERNANDES (5ª FEIRA)</title>
   </programme>
   <programme start="20270105123000 +0000" stop="20270105130000 +0000" channel="radioportimao">
     <title lang="pt">PARODIANTES DE LISBOA</title>
@@ -646,35 +472,14 @@
   <programme start="20270105130000 +0000" stop="20270105140000 +0000" channel="radioportimao">
     <title lang="pt">INTERVALO</title>
   </programme>
-  <programme start="20270105140000 +0000" stop="20270106140000 +0000" channel="radioportimao">
-    <title lang="pt">INFORMAÇÃO</title>
-  </programme>
-  <programme start="20270105140000 +0000" stop="20270106140000 +0000" channel="radioportimao">
-    <title lang="pt">100 PALAVRAS – GRATO (</title>
-  </programme>
-  <programme start="20270105140000 +0000" stop="20270106140000 +0000" channel="radioportimao">
-    <title lang="pt">ENTRE NOTAS DE MÚSICA (3ª, 5ª E 6ª FEIRA)</title>
-  </programme>
   <programme start="20270105140000 +0000" stop="20270105150000 +0000" channel="radioportimao">
-    <title lang="pt">PROGRAMA KARRANCA (4ª FEIRA)</title>
+    <title lang="pt">INFORMAÇÃO / ESPAÇO REGIONAL</title>
   </programme>
-  <programme start="20270105150000 +0000" stop="20270105163000 +0000" channel="radioportimao">
-    <title lang="pt">UM CERTO ORIENTE (</title>
+  <programme start="20270105150000 +0000" stop="20270105170000 +0000" channel="radioportimao">
+    <title lang="pt">PROGRAMAÇÃO DA TARDE</title>
   </programme>
-  <programme start="20270105163000 +0000" stop="20270105170000 +0000" channel="radioportimao">
-    <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
-  </programme>
-  <programme start="20270105170000 +0000" stop="20270106170000 +0000" channel="radioportimao">
-    <title lang="pt">HORA DO BRASIL</title>
-  </programme>
-  <programme start="20270105170000 +0000" stop="20270105173000 +0000" channel="radioportimao">
-    <title lang="pt">FADO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270105173000 +0000" stop="20270106173000 +0000" channel="radioportimao">
-    <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270105173000 +0000" stop="20270105180000 +0000" channel="radioportimao">
-    <title lang="pt">REFLEXÓES DE FÁBIO FERNANDES (5ª FEIRA)</title>
+  <programme start="20270105170000 +0000" stop="20270105180000 +0000" channel="radioportimao">
+    <title lang="pt">HORA DO BRASIL / FADO</title>
   </programme>
   <programme start="20270105180000 +0000" stop="20270105190000 +0000" channel="radioportimao">
     <title lang="pt">SUPER KIZOMBA</title>
@@ -688,56 +493,20 @@
   <programme start="20270105193000 +0000" stop="20270105200000 +0000" channel="radioportimao">
     <title lang="pt">PARODIANTES DE LISBOA</title>
   </programme>
-  <programme start="20270105200000 +0000" stop="20270106200000 +0000" channel="radioportimao">
-    <title lang="pt">NO OUTRO LADO DO FM (</title>
-  </programme>
-  <programme start="20270105200000 +0000" stop="20270105210000 +0000" channel="radioportimao">
-    <title lang="pt">PONTO DE ENCONTRO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270105210000 +0000" stop="20270106210000 +0000" channel="radioportimao">
-    <title lang="pt">NOVOS VALORES (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270105210000 +0000" stop="20270105220000 +0000" channel="radioportimao">
-    <title lang="pt">CIDADE+ (5ª FEIRA)</title>
-  </programme>
-  <programme start="20270105220000 +0000" stop="20270105230000 +0000" channel="radioportimao">
-    <title lang="pt">AB PLAY (</title>
-  </programme>
-  <programme start="20270105230000 +0000" stop="20270106000000 +0000" channel="radioportimao">
-    <title lang="pt">CASCAIS GARAGE (3ª FEIRA)</title>
+  <programme start="20270105200000 +0000" stop="20270106000000 +0000" channel="radioportimao">
+    <title lang="pt">PROGRAMAÇÃO NOCTURNA</title>
   </programme>
   <programme start="20270106000000 +0000" stop="20270106050000 +0000" channel="radioportimao">
     <title lang="pt">PLAYLIST OLP POP</title>
   </programme>
   <programme start="20270106050000 +0000" stop="20270106080000 +0000" channel="radioportimao">
-    <title lang="pt">MUSICA NO CORAÇÃO</title>
+    <title lang="pt">MÚSICA NO CORAÇÃO</title>
   </programme>
   <programme start="20270106080000 +0000" stop="20270106083000 +0000" channel="radioportimao">
     <title lang="pt">INFORMAÇÃO</title>
   </programme>
-  <programme start="20270106083000 +0000" stop="20270106100000 +0000" channel="radioportimao">
-    <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
-  </programme>
-  <programme start="20270106100000 +0000" stop="20270106103000 +0000" channel="radioportimao">
+  <programme start="20270106100000 +0000" stop="20270106123000 +0000" channel="radioportimao">
     <title lang="pt">CAFÉ &amp; COMPANHIA</title>
-  </programme>
-  <programme start="20270106103000 +0000" stop="20270107103000 +0000" channel="radioportimao">
-    <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270106103000 +0000" stop="20270106103500 +0000" channel="radioportimao">
-    <title lang="pt">UMA MÚSICA PARA A MESA DO CANTO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270106103500 +0000" stop="20270106104000 +0000" channel="radioportimao">
-    <title lang="pt">ALMANAQUE</title>
-  </programme>
-  <programme start="20270106104000 +0000" stop="20270106113000 +0000" channel="radioportimao">
-    <title lang="pt">DESTAQUES DA IMPRENSA REGIONAL (5ª FEIRA)</title>
-  </programme>
-  <programme start="20270106113000 +0000" stop="20270107113000 +0000" channel="radioportimao">
-    <title lang="pt">CELEBRIDADES INTERNACIONAIS (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270106113000 +0000" stop="20270106123000 +0000" channel="radioportimao">
-    <title lang="pt">REFLEXÕES DE FÁBIO FERNANDES (5ª FEIRA)</title>
   </programme>
   <programme start="20270106123000 +0000" stop="20270106130000 +0000" channel="radioportimao">
     <title lang="pt">PARODIANTES DE LISBOA</title>
@@ -745,35 +514,14 @@
   <programme start="20270106130000 +0000" stop="20270106140000 +0000" channel="radioportimao">
     <title lang="pt">INTERVALO</title>
   </programme>
-  <programme start="20270106140000 +0000" stop="20270107140000 +0000" channel="radioportimao">
-    <title lang="pt">INFORMAÇÃO</title>
-  </programme>
-  <programme start="20270106140000 +0000" stop="20270107140000 +0000" channel="radioportimao">
-    <title lang="pt">100 PALAVRAS – GRATO (</title>
-  </programme>
-  <programme start="20270106140000 +0000" stop="20270107140000 +0000" channel="radioportimao">
-    <title lang="pt">ENTRE NOTAS DE MÚSICA (3ª, 5ª E 6ª FEIRA)</title>
-  </programme>
   <programme start="20270106140000 +0000" stop="20270106150000 +0000" channel="radioportimao">
-    <title lang="pt">PROGRAMA KARRANCA (4ª FEIRA)</title>
+    <title lang="pt">INFORMAÇÃO / ESPAÇO REGIONAL</title>
   </programme>
-  <programme start="20270106150000 +0000" stop="20270106163000 +0000" channel="radioportimao">
-    <title lang="pt">UM CERTO ORIENTE (</title>
+  <programme start="20270106150000 +0000" stop="20270106170000 +0000" channel="radioportimao">
+    <title lang="pt">PROGRAMAÇÃO DA TARDE</title>
   </programme>
-  <programme start="20270106163000 +0000" stop="20270106170000 +0000" channel="radioportimao">
-    <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
-  </programme>
-  <programme start="20270106170000 +0000" stop="20270107170000 +0000" channel="radioportimao">
-    <title lang="pt">HORA DO BRASIL</title>
-  </programme>
-  <programme start="20270106170000 +0000" stop="20270106173000 +0000" channel="radioportimao">
-    <title lang="pt">FADO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270106173000 +0000" stop="20270107173000 +0000" channel="radioportimao">
-    <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270106173000 +0000" stop="20270106180000 +0000" channel="radioportimao">
-    <title lang="pt">REFLEXÓES DE FÁBIO FERNANDES (5ª FEIRA)</title>
+  <programme start="20270106170000 +0000" stop="20270106180000 +0000" channel="radioportimao">
+    <title lang="pt">HORA DO BRASIL / FADO</title>
   </programme>
   <programme start="20270106180000 +0000" stop="20270106190000 +0000" channel="radioportimao">
     <title lang="pt">SUPER KIZOMBA</title>
@@ -787,56 +535,23 @@
   <programme start="20270106193000 +0000" stop="20270106200000 +0000" channel="radioportimao">
     <title lang="pt">PARODIANTES DE LISBOA</title>
   </programme>
-  <programme start="20270106200000 +0000" stop="20270107200000 +0000" channel="radioportimao">
-    <title lang="pt">NO OUTRO LADO DO FM (</title>
-  </programme>
-  <programme start="20270106200000 +0000" stop="20270106210000 +0000" channel="radioportimao">
-    <title lang="pt">PONTO DE ENCONTRO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270106210000 +0000" stop="20270107210000 +0000" channel="radioportimao">
-    <title lang="pt">NOVOS VALORES (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270106210000 +0000" stop="20270106220000 +0000" channel="radioportimao">
-    <title lang="pt">CIDADE+ (5ª FEIRA)</title>
-  </programme>
-  <programme start="20270106220000 +0000" stop="20270106230000 +0000" channel="radioportimao">
-    <title lang="pt">AB PLAY (</title>
-  </programme>
-  <programme start="20270106230000 +0000" stop="20270107000000 +0000" channel="radioportimao">
-    <title lang="pt">CASCAIS GARAGE (3ª FEIRA)</title>
+  <programme start="20270106200000 +0000" stop="20270107000000 +0000" channel="radioportimao">
+    <title lang="pt">PROGRAMAÇÃO NOCTURNA</title>
   </programme>
   <programme start="20270107000000 +0000" stop="20270107050000 +0000" channel="radioportimao">
     <title lang="pt">PLAYLIST OLP POP</title>
   </programme>
   <programme start="20270107050000 +0000" stop="20270107080000 +0000" channel="radioportimao">
-    <title lang="pt">MUSICA NO CORAÇÃO</title>
+    <title lang="pt">MÚSICA NO CORAÇÃO</title>
   </programme>
   <programme start="20270107080000 +0000" stop="20270107083000 +0000" channel="radioportimao">
     <title lang="pt">INFORMAÇÃO</title>
   </programme>
   <programme start="20270107083000 +0000" stop="20270107100000 +0000" channel="radioportimao">
-    <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
+    <title lang="pt">PRAZERES INTERROMPIDOS</title>
   </programme>
-  <programme start="20270107100000 +0000" stop="20270107103000 +0000" channel="radioportimao">
+  <programme start="20270107100000 +0000" stop="20270107123000 +0000" channel="radioportimao">
     <title lang="pt">CAFÉ &amp; COMPANHIA</title>
-  </programme>
-  <programme start="20270107103000 +0000" stop="20270108103000 +0000" channel="radioportimao">
-    <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270107103000 +0000" stop="20270107103500 +0000" channel="radioportimao">
-    <title lang="pt">UMA MÚSICA PARA A MESA DO CANTO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270107103500 +0000" stop="20270107104000 +0000" channel="radioportimao">
-    <title lang="pt">ALMANAQUE</title>
-  </programme>
-  <programme start="20270107104000 +0000" stop="20270107113000 +0000" channel="radioportimao">
-    <title lang="pt">DESTAQUES DA IMPRENSA REGIONAL (5ª FEIRA)</title>
-  </programme>
-  <programme start="20270107113000 +0000" stop="20270108113000 +0000" channel="radioportimao">
-    <title lang="pt">CELEBRIDADES INTERNACIONAIS (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270107113000 +0000" stop="20270107123000 +0000" channel="radioportimao">
-    <title lang="pt">REFLEXÕES DE FÁBIO FERNANDES (5ª FEIRA)</title>
   </programme>
   <programme start="20270107123000 +0000" stop="20270107130000 +0000" channel="radioportimao">
     <title lang="pt">PARODIANTES DE LISBOA</title>
@@ -844,35 +559,14 @@
   <programme start="20270107130000 +0000" stop="20270107140000 +0000" channel="radioportimao">
     <title lang="pt">INTERVALO</title>
   </programme>
-  <programme start="20270107140000 +0000" stop="20270108140000 +0000" channel="radioportimao">
-    <title lang="pt">INFORMAÇÃO</title>
-  </programme>
-  <programme start="20270107140000 +0000" stop="20270108140000 +0000" channel="radioportimao">
-    <title lang="pt">100 PALAVRAS – GRATO (</title>
-  </programme>
-  <programme start="20270107140000 +0000" stop="20270108140000 +0000" channel="radioportimao">
-    <title lang="pt">ENTRE NOTAS DE MÚSICA (3ª, 5ª E 6ª FEIRA)</title>
-  </programme>
   <programme start="20270107140000 +0000" stop="20270107150000 +0000" channel="radioportimao">
-    <title lang="pt">PROGRAMA KARRANCA (4ª FEIRA)</title>
+    <title lang="pt">INFORMAÇÃO / ESPAÇO REGIONAL</title>
   </programme>
-  <programme start="20270107150000 +0000" stop="20270107163000 +0000" channel="radioportimao">
-    <title lang="pt">UM CERTO ORIENTE (</title>
+  <programme start="20270107150000 +0000" stop="20270107170000 +0000" channel="radioportimao">
+    <title lang="pt">PROGRAMAÇÃO DA TARDE</title>
   </programme>
-  <programme start="20270107163000 +0000" stop="20270107170000 +0000" channel="radioportimao">
-    <title lang="pt">PRAZERES INTERROMPIDOS (3ª E 5ª FEIRA)</title>
-  </programme>
-  <programme start="20270107170000 +0000" stop="20270108170000 +0000" channel="radioportimao">
-    <title lang="pt">HORA DO BRASIL</title>
-  </programme>
-  <programme start="20270107170000 +0000" stop="20270107173000 +0000" channel="radioportimao">
-    <title lang="pt">FADO (6ª FEIRA)</title>
-  </programme>
-  <programme start="20270107173000 +0000" stop="20270108173000 +0000" channel="radioportimao">
-    <title lang="pt">AS CRÓNICAS DA ISABEL (4ª FEIRA)</title>
-  </programme>
-  <programme start="20270107173000 +0000" stop="20270107180000 +0000" channel="radioportimao">
-    <title lang="pt">REFLEXÓES DE FÁBIO FERNANDES (5ª FEIRA)</title>
+  <programme start="20270107170000 +0000" stop="20270107180000 +0000" channel="radioportimao">
+    <title lang="pt">HORA DO BRASIL / FADO</title>
   </programme>
   <programme start="20270107180000 +0000" stop="20270107190000 +0000" channel="radioportimao">
     <title lang="pt">SUPER KIZOMBA</title>
@@ -886,59 +580,50 @@
   <programme start="20270107193000 +0000" stop="20270107200000 +0000" channel="radioportimao">
     <title lang="pt">PARODIANTES DE LISBOA</title>
   </programme>
-  <programme start="20270107200000 +0000" stop="20270108200000 +0000" channel="radioportimao">
-    <title lang="pt">NO OUTRO LADO DO FM (</title>
+  <programme start="20270107200000 +0000" stop="20270108000000 +0000" channel="radioportimao">
+    <title lang="pt">PROGRAMAÇÃO NOCTURNA</title>
   </programme>
-  <programme start="20270107200000 +0000" stop="20270107210000 +0000" channel="radioportimao">
-    <title lang="pt">PONTO DE ENCONTRO (6ª FEIRA)</title>
+  <programme start="20270108000000 +0000" stop="20270108050000 +0000" channel="radioportimao">
+    <title lang="pt">PLAYLIST OLP POP</title>
   </programme>
-  <programme start="20270107210000 +0000" stop="20270108210000 +0000" channel="radioportimao">
-    <title lang="pt">NOVOS VALORES (4ª FEIRA)</title>
+  <programme start="20270108050000 +0000" stop="20270108080000 +0000" channel="radioportimao">
+    <title lang="pt">MÚSICA NO CORAÇÃO</title>
   </programme>
-  <programme start="20270107210000 +0000" stop="20270107220000 +0000" channel="radioportimao">
-    <title lang="pt">CIDADE+ (5ª FEIRA)</title>
+  <programme start="20270108080000 +0000" stop="20270108083000 +0000" channel="radioportimao">
+    <title lang="pt">INFORMAÇÃO</title>
   </programme>
-  <programme start="20270107220000 +0000" stop="20270107230000 +0000" channel="radioportimao">
-    <title lang="pt">AB PLAY (</title>
+  <programme start="20270108100000 +0000" stop="20270108123000 +0000" channel="radioportimao">
+    <title lang="pt">CAFÉ &amp; COMPANHIA</title>
   </programme>
-  <programme start="20270107230000 +0000" stop="20270108000000 +0000" channel="radioportimao">
-    <title lang="pt">CASCAIS GARAGE (3ª FEIRA)</title>
+  <programme start="20270108123000 +0000" stop="20270108130000 +0000" channel="radioportimao">
+    <title lang="pt">PARODIANTES DE LISBOA</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="radiohorizonte">
-    <title lang="pt">Fresh Beats (REP)</title>
+  <programme start="20270108130000 +0000" stop="20270108140000 +0000" channel="radioportimao">
+    <title lang="pt">INTERVALO</title>
   </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="radiohorizonte">
-    <title lang="pt">X Radio Show Mayze x Faria</title>
+  <programme start="20270108140000 +0000" stop="20270108150000 +0000" channel="radioportimao">
+    <title lang="pt">INFORMAÇÃO / ESPAÇO REGIONAL</title>
   </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="radiohorizonte">
-    <title lang="pt">Cadência Eletrónica</title>
+  <programme start="20270108150000 +0000" stop="20270108170000 +0000" channel="radioportimao">
+    <title lang="pt">PROGRAMAÇÃO DA TARDE</title>
   </programme>
-  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="radiohorizonte">
-    <title lang="pt">Soulganster Records</title>
+  <programme start="20270108170000 +0000" stop="20270108180000 +0000" channel="radioportimao">
+    <title lang="pt">HORA DO BRASIL / FADO</title>
   </programme>
-  <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="radiohorizonte">
-    <title lang="pt">Cadência Eletrónica (REP)</title>
+  <programme start="20270108180000 +0000" stop="20270108190000 +0000" channel="radioportimao">
+    <title lang="pt">SUPER KIZOMBA</title>
   </programme>
-  <programme start="20270101050000 +0000" stop="20270101070000 +0000" channel="radiohorizonte">
-    <title lang="pt">100% Nacional</title>
+  <programme start="20270108190000 +0000" stop="20270108190500 +0000" channel="radioportimao">
+    <title lang="pt">INFORMAÇÃO</title>
   </programme>
-  <programme start="20270101070000 +0000" stop="20270101100000 +0000" channel="radiohorizonte">
-    <title lang="pt">A Linha do Horizonte</title>
+  <programme start="20270108190500 +0000" stop="20270108193000 +0000" channel="radioportimao">
+    <title lang="pt">ANOS 80/90</title>
   </programme>
-  <programme start="20270101100000 +0000" stop="20270101130000 +0000" channel="radiohorizonte">
-    <title lang="pt">As Manhãs da Horizonte</title>
+  <programme start="20270108193000 +0000" stop="20270108200000 +0000" channel="radioportimao">
+    <title lang="pt">PARODIANTES DE LISBOA</title>
   </programme>
-  <programme start="20270101130000 +0000" stop="20270101200000 +0000" channel="radiohorizonte">
-    <title lang="pt">Horizonte Non Stop</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="radiohorizonte">
-    <title lang="pt">Soundtrip</title>
-  </programme>
-  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="radiohorizonte">
-    <title lang="pt">Clubbing</title>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="radiohorizonte">
-    <title lang="pt">In Stereo</title>
+  <programme start="20270108200000 +0000" stop="20270109000000 +0000" channel="radioportimao">
+    <title lang="pt">PROGRAMAÇÃO NOCTURNA</title>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="radiohorizonte">
     <title lang="pt">Infinity Radio Show (REP)</title>
@@ -1135,395 +820,125 @@
   <programme start="20270107220000 +0000" stop="20270108000000 +0000" channel="radiohorizonte">
     <title lang="pt">Horizonte Dance Factory</title>
   </programme>
-  <programme start="20270101001000 +0000" stop="20270101065900 +0000" channel="radiogilao">
-    <title lang="pt">Madrugadas Rádio</title>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="radiohorizonte">
+    <title lang="pt">Fresh Beats (REP)</title>
   </programme>
-  <programme start="20270101071500 +0000" stop="20270101075900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs Rádio</title>
+  <programme start="20270108010000 +0000" stop="20270108020000 +0000" channel="radiohorizonte">
+    <title lang="pt">X Radio Show Mayze x Faria</title>
   </programme>
-  <programme start="20270101081000 +0000" stop="20270101085900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs Rádio</title>
+  <programme start="20270108020000 +0000" stop="20270108030000 +0000" channel="radiohorizonte">
+    <title lang="pt">Cadência Eletrónica</title>
   </programme>
-  <programme start="20270101091000 +0000" stop="20270101095900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs Rádio</title>
+  <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="radiohorizonte">
+    <title lang="pt">Soulganster Records</title>
   </programme>
-  <programme start="20270101101000 +0000" stop="20270101105900 +0000" channel="radiogilao">
-    <title lang="pt">Haja Manhã</title>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="radiohorizonte">
+    <title lang="pt">Cadência Eletrónica (REP)</title>
   </programme>
-  <programme start="20270101110500 +0000" stop="20270101115900 +0000" channel="radiogilao">
-    <title lang="pt">Haja Manhã</title>
+  <programme start="20270108050000 +0000" stop="20270108070000 +0000" channel="radiohorizonte">
+    <title lang="pt">100% Nacional</title>
   </programme>
-  <programme start="20270101122000 +0000" stop="20270101125900 +0000" channel="radiogilao">
-    <title lang="pt">Música a Gosto</title>
+  <programme start="20270108070000 +0000" stop="20270108100000 +0000" channel="radiohorizonte">
+    <title lang="pt">A Linha do Horizonte</title>
   </programme>
-  <programme start="20270101131000 +0000" stop="20270101135900 +0000" channel="radiogilao">
-    <title lang="pt">Hora de Almoço</title>
+  <programme start="20270108100000 +0000" stop="20270108130000 +0000" channel="radiohorizonte">
+    <title lang="pt">As Manhãs da Horizonte</title>
   </programme>
-  <programme start="20270101140500 +0000" stop="20270101145900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
+  <programme start="20270108130000 +0000" stop="20270108200000 +0000" channel="radiohorizonte">
+    <title lang="pt">Horizonte Non Stop</title>
   </programme>
-  <programme start="20270101150500 +0000" stop="20270101155900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
+  <programme start="20270108200000 +0000" stop="20270108210000 +0000" channel="radiohorizonte">
+    <title lang="pt">Soundtrip</title>
   </programme>
-  <programme start="20270101160500 +0000" stop="20270101165900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
+  <programme start="20270108210000 +0000" stop="20270108230000 +0000" channel="radiohorizonte">
+    <title lang="pt">Clubbing</title>
   </programme>
-  <programme start="20270101171000 +0000" stop="20270101175900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270101182000 +0000" stop="20270101185900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270101191500 +0000" stop="20270101195900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270101200500 +0000" stop="20270101205900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270101211000 +0000" stop="20270101215900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270101221500 +0000" stop="20270101225900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270101230100 +0000" stop="20270101235900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="radiohorizonte">
+    <title lang="pt">In Stereo</title>
   </programme>
   <programme start="20270102001000 +0000" stop="20270102065900 +0000" channel="radiogilao">
     <title lang="pt">Madrugadas Rádio</title>
   </programme>
-  <programme start="20270102071500 +0000" stop="20270102075900 +0000" channel="radiogilao">
+  <programme start="20270102071500 +0000" stop="20270102135900 +0000" channel="radiogilao">
     <title lang="pt">Manhãs Rádio</title>
   </programme>
-  <programme start="20270102081000 +0000" stop="20270102085900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs Rádio</title>
-  </programme>
-  <programme start="20270102091000 +0000" stop="20270102095900 +0000" channel="radiogilao">
-    <title lang="pt">Rádio Jovem</title>
-  </programme>
-  <programme start="20270102101000 +0000" stop="20270102105900 +0000" channel="radiogilao">
-    <title lang="pt">Rádio Jovem</title>
-  </programme>
-  <programme start="20270102110500 +0000" stop="20270102115900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs de Sábado</title>
-  </programme>
-  <programme start="20270102122000 +0000" stop="20270102125900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs de Sábado</title>
-  </programme>
-  <programme start="20270102131000 +0000" stop="20270102135900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Sábado</title>
-  </programme>
-  <programme start="20270102140500 +0000" stop="20270102145900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Sábado</title>
-  </programme>
-  <programme start="20270102150500 +0000" stop="20270102155900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Sábado</title>
-  </programme>
-  <programme start="20270102160500 +0000" stop="20270102165900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Sábado</title>
-  </programme>
-  <programme start="20270102171000 +0000" stop="20270102175900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Sábado</title>
-  </programme>
-  <programme start="20270102182000 +0000" stop="20270102185900 +0000" channel="radiogilao">
+  <programme start="20270102140500 +0000" stop="20270102195900 +0000" channel="radiogilao">
     <title lang="pt">Tardes Rádio</title>
   </programme>
-  <programme start="20270102191500 +0000" stop="20270102195900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270102200500 +0000" stop="20270102205900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270102211000 +0000" stop="20270102215900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270102221500 +0000" stop="20270102225900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270102230100 +0000" stop="20270102235900 +0000" channel="radiogilao">
+  <programme start="20270102200500 +0000" stop="20270102235900 +0000" channel="radiogilao">
     <title lang="pt">Noites Rádio</title>
   </programme>
   <programme start="20270103001000 +0000" stop="20270103065900 +0000" channel="radiogilao">
     <title lang="pt">Madrugadas Rádio</title>
   </programme>
-  <programme start="20270103071500 +0000" stop="20270103075900 +0000" channel="radiogilao">
+  <programme start="20270103071500 +0000" stop="20270103135900 +0000" channel="radiogilao">
     <title lang="pt">Manhãs Rádio</title>
   </programme>
-  <programme start="20270103081000 +0000" stop="20270103085900 +0000" channel="radiogilao">
-    <title lang="pt">Bom dia Algarve</title>
-  </programme>
-  <programme start="20270103091000 +0000" stop="20270103095900 +0000" channel="radiogilao">
-    <title lang="pt">Bom dia Algarve</title>
-  </programme>
-  <programme start="20270103101000 +0000" stop="20270103105900 +0000" channel="radiogilao">
-    <title lang="pt">Bom dia Algarve</title>
-  </programme>
-  <programme start="20270103110500 +0000" stop="20270103115900 +0000" channel="radiogilao">
-    <title lang="pt">Bom dia Algarve</title>
-  </programme>
-  <programme start="20270103122000 +0000" stop="20270103125900 +0000" channel="radiogilao">
-    <title lang="pt">Hora de Almoço</title>
-  </programme>
-  <programme start="20270103131000 +0000" stop="20270103135900 +0000" channel="radiogilao">
-    <title lang="pt">Hora de Almoço</title>
-  </programme>
-  <programme start="20270103140500 +0000" stop="20270103145900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Domingo</title>
-  </programme>
-  <programme start="20270103150500 +0000" stop="20270103155900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Domingo</title>
-  </programme>
-  <programme start="20270103160500 +0000" stop="20270103165900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Domingo</title>
-  </programme>
-  <programme start="20270103171000 +0000" stop="20270103175900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Domingo</title>
-  </programme>
-  <programme start="20270103182000 +0000" stop="20270103185900 +0000" channel="radiogilao">
+  <programme start="20270103140500 +0000" stop="20270103195900 +0000" channel="radiogilao">
     <title lang="pt">Tardes Rádio</title>
   </programme>
-  <programme start="20270103191500 +0000" stop="20270103195900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270103200500 +0000" stop="20270103205900 +0000" channel="radiogilao">
-    <title lang="pt">A Outra Voz</title>
-  </programme>
-  <programme start="20270103211000 +0000" stop="20270103215900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270103221500 +0000" stop="20270103225900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270103230100 +0000" stop="20270103235900 +0000" channel="radiogilao">
+  <programme start="20270103200500 +0000" stop="20270103235900 +0000" channel="radiogilao">
     <title lang="pt">Noites Rádio</title>
   </programme>
   <programme start="20270104001000 +0000" stop="20270104065900 +0000" channel="radiogilao">
     <title lang="pt">Madrugadas Rádio</title>
   </programme>
-  <programme start="20270104071500 +0000" stop="20270104075900 +0000" channel="radiogilao">
+  <programme start="20270104071500 +0000" stop="20270104135900 +0000" channel="radiogilao">
     <title lang="pt">Manhãs Rádio</title>
   </programme>
-  <programme start="20270104081000 +0000" stop="20270104085900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs Rádio</title>
-  </programme>
-  <programme start="20270104091000 +0000" stop="20270104095900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs Rádio</title>
-  </programme>
-  <programme start="20270104101000 +0000" stop="20270104105900 +0000" channel="radiogilao">
-    <title lang="pt">Haja Manhã</title>
-  </programme>
-  <programme start="20270104110500 +0000" stop="20270104115900 +0000" channel="radiogilao">
-    <title lang="pt">Haja Manhã</title>
-  </programme>
-  <programme start="20270104122000 +0000" stop="20270104125900 +0000" channel="radiogilao">
-    <title lang="pt">Música a Gosto</title>
-  </programme>
-  <programme start="20270104131000 +0000" stop="20270104135900 +0000" channel="radiogilao">
-    <title lang="pt">Hora de Almoço</title>
-  </programme>
-  <programme start="20270104140500 +0000" stop="20270104145900 +0000" channel="radiogilao">
+  <programme start="20270104140500 +0000" stop="20270104195900 +0000" channel="radiogilao">
     <title lang="pt">Tardes Rádio</title>
   </programme>
-  <programme start="20270104150500 +0000" stop="20270104155900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270104160500 +0000" stop="20270104165900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270104171000 +0000" stop="20270104175900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270104182000 +0000" stop="20270104185900 +0000" channel="radiogilao">
-    <title lang="pt">Do Lado de Cá</title>
-  </programme>
-  <programme start="20270104191500 +0000" stop="20270104195900 +0000" channel="radiogilao">
-    <title lang="pt">Do Lado de Cá</title>
-  </programme>
-  <programme start="20270104200500 +0000" stop="20270104205900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270104211000 +0000" stop="20270104215900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270104221000 +0000" stop="20270104225900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270104230100 +0000" stop="20270104235900 +0000" channel="radiogilao">
+  <programme start="20270104200500 +0000" stop="20270104235900 +0000" channel="radiogilao">
     <title lang="pt">Noites Rádio</title>
   </programme>
   <programme start="20270105001000 +0000" stop="20270105065900 +0000" channel="radiogilao">
     <title lang="pt">Madrugadas Rádio</title>
   </programme>
-  <programme start="20270105071500 +0000" stop="20270105075900 +0000" channel="radiogilao">
+  <programme start="20270105071500 +0000" stop="20270105135900 +0000" channel="radiogilao">
     <title lang="pt">Manhãs Rádio</title>
   </programme>
-  <programme start="20270105081000 +0000" stop="20270105085900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs Rádio</title>
-  </programme>
-  <programme start="20270105091000 +0000" stop="20270105095900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs Rádio</title>
-  </programme>
-  <programme start="20270105101000 +0000" stop="20270105105900 +0000" channel="radiogilao">
-    <title lang="pt">Haja Manhã</title>
-  </programme>
-  <programme start="20270105110500 +0000" stop="20270105115900 +0000" channel="radiogilao">
-    <title lang="pt">Haja Manhã</title>
-  </programme>
-  <programme start="20270105122000 +0000" stop="20270105125900 +0000" channel="radiogilao">
-    <title lang="pt">Música a Gosto</title>
-  </programme>
-  <programme start="20270105131000 +0000" stop="20270105135900 +0000" channel="radiogilao">
-    <title lang="pt">Hora de Almoço</title>
-  </programme>
-  <programme start="20270105140500 +0000" stop="20270105145900 +0000" channel="radiogilao">
+  <programme start="20270105140500 +0000" stop="20270105195900 +0000" channel="radiogilao">
     <title lang="pt">Tardes Rádio</title>
   </programme>
-  <programme start="20270105150500 +0000" stop="20270105155900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270105160500 +0000" stop="20270105165900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270105171000 +0000" stop="20270105175900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270105182000 +0000" stop="20270105185900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270105191500 +0000" stop="20270105195900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270105200500 +0000" stop="20270105205900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270105211000 +0000" stop="20270105215900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270105221500 +0000" stop="20270105225900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270105230100 +0000" stop="20270105235900 +0000" channel="radiogilao">
+  <programme start="20270105200500 +0000" stop="20270105235900 +0000" channel="radiogilao">
     <title lang="pt">Noites Rádio</title>
   </programme>
   <programme start="20270106001000 +0000" stop="20270106065900 +0000" channel="radiogilao">
     <title lang="pt">Madrugadas Rádio</title>
   </programme>
-  <programme start="20270106071500 +0000" stop="20270106075900 +0000" channel="radiogilao">
+  <programme start="20270106071500 +0000" stop="20270106135900 +0000" channel="radiogilao">
     <title lang="pt">Manhãs Rádio</title>
   </programme>
-  <programme start="20270106081000 +0000" stop="20270106085900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs Rádio</title>
-  </programme>
-  <programme start="20270106091000 +0000" stop="20270106095900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs Rádio</title>
-  </programme>
-  <programme start="20270106101000 +0000" stop="20270106105900 +0000" channel="radiogilao">
-    <title lang="pt">Haja Manhã</title>
-  </programme>
-  <programme start="20270106110500 +0000" stop="20270106115900 +0000" channel="radiogilao">
-    <title lang="pt">Haja Manhã</title>
-  </programme>
-  <programme start="20270106122000 +0000" stop="20270106125900 +0000" channel="radiogilao">
-    <title lang="pt">Música a Gosto</title>
-  </programme>
-  <programme start="20270106131000 +0000" stop="20270106135900 +0000" channel="radiogilao">
-    <title lang="pt">Hora de Almoço</title>
-  </programme>
-  <programme start="20270106140500 +0000" stop="20270106145900 +0000" channel="radiogilao">
+  <programme start="20270106140500 +0000" stop="20270106195900 +0000" channel="radiogilao">
     <title lang="pt">Tardes Rádio</title>
   </programme>
-  <programme start="20270106150500 +0000" stop="20270106155900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270106160500 +0000" stop="20270106165900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270106171000 +0000" stop="20270106175900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270106182000 +0000" stop="20270106185900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270106191500 +0000" stop="20270106195900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270106200500 +0000" stop="20270106205900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270106211000 +0000" stop="20270106215900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270106221500 +0000" stop="20270106225900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270106230100 +0000" stop="20270106235900 +0000" channel="radiogilao">
+  <programme start="20270106200500 +0000" stop="20270106235900 +0000" channel="radiogilao">
     <title lang="pt">Noites Rádio</title>
   </programme>
   <programme start="20270107001000 +0000" stop="20270107065900 +0000" channel="radiogilao">
     <title lang="pt">Madrugadas Rádio</title>
   </programme>
-  <programme start="20270107071500 +0000" stop="20270107075900 +0000" channel="radiogilao">
+  <programme start="20270107071500 +0000" stop="20270107135900 +0000" channel="radiogilao">
     <title lang="pt">Manhãs Rádio</title>
   </programme>
-  <programme start="20270107081000 +0000" stop="20270107085900 +0000" channel="radiogilao">
+  <programme start="20270107140500 +0000" stop="20270107195900 +0000" channel="radiogilao">
+    <title lang="pt">Tardes Rádio</title>
+  </programme>
+  <programme start="20270107200500 +0000" stop="20270107235900 +0000" channel="radiogilao">
+    <title lang="pt">Noites Rádio</title>
+  </programme>
+  <programme start="20270108001000 +0000" stop="20270108065900 +0000" channel="radiogilao">
+    <title lang="pt">Madrugadas Rádio</title>
+  </programme>
+  <programme start="20270108071500 +0000" stop="20270108135900 +0000" channel="radiogilao">
     <title lang="pt">Manhãs Rádio</title>
   </programme>
-  <programme start="20270107091000 +0000" stop="20270107095900 +0000" channel="radiogilao">
-    <title lang="pt">Manhãs Rádio</title>
-  </programme>
-  <programme start="20270107101000 +0000" stop="20270107105900 +0000" channel="radiogilao">
-    <title lang="pt">Haja Manhã</title>
-  </programme>
-  <programme start="20270107110500 +0000" stop="20270107115900 +0000" channel="radiogilao">
-    <title lang="pt">Haja Manhã</title>
-  </programme>
-  <programme start="20270107122000 +0000" stop="20270107125900 +0000" channel="radiogilao">
-    <title lang="pt">Música a Gosto</title>
-  </programme>
-  <programme start="20270107131000 +0000" stop="20270107135900 +0000" channel="radiogilao">
-    <title lang="pt">Hora de Almoço</title>
-  </programme>
-  <programme start="20270107140500 +0000" stop="20270107145900 +0000" channel="radiogilao">
+  <programme start="20270108140500 +0000" stop="20270108195900 +0000" channel="radiogilao">
     <title lang="pt">Tardes Rádio</title>
   </programme>
-  <programme start="20270107150500 +0000" stop="20270107155900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270107160500 +0000" stop="20270107165900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270107171000 +0000" stop="20270107175900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270107182000 +0000" stop="20270107185900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270107191500 +0000" stop="20270107195900 +0000" channel="radiogilao">
-    <title lang="pt">Tardes Rádio</title>
-  </programme>
-  <programme start="20270107200500 +0000" stop="20270107205900 +0000" channel="radiogilao">
+  <programme start="20270108200500 +0000" stop="20270108235900 +0000" channel="radiogilao">
     <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270107211000 +0000" stop="20270107215900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270107221500 +0000" stop="20270107225900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270107230100 +0000" stop="20270107235900 +0000" channel="radiogilao">
-    <title lang="pt">Noites Rádio</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101070000 +0000" channel="radiolagoa">
-    <title lang="pt">Madrugada</title>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101130000 +0000" channel="radiolagoa">
-    <title lang="pt">Manhãs da Lagoa</title>
-  </programme>
-  <programme start="20270101130000 +0000" stop="20270101200000 +0000" channel="radiolagoa">
-    <title lang="pt">Tardes da Lagoa</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270102000000 +0000" channel="radiolagoa">
-    <title lang="pt">Noite</title>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102070000 +0000" channel="radiolagoa">
     <title lang="pt">Madrugada</title>
@@ -1597,17 +1012,17 @@
   <programme start="20270107200000 +0000" stop="20270108000000 +0000" channel="radiolagoa">
     <title lang="pt">Noite</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101070000 +0000" channel="radioalvor">
-    <title lang="pt">Madrugada Alvor</title>
+  <programme start="20270108000000 +0000" stop="20270108070000 +0000" channel="radiolagoa">
+    <title lang="pt">Madrugada</title>
   </programme>
-  <programme start="20270101070000 +0000" stop="20270101130000 +0000" channel="radioalvor">
-    <title lang="pt">Manhãs da Alvor</title>
+  <programme start="20270108070000 +0000" stop="20270108130000 +0000" channel="radiolagoa">
+    <title lang="pt">Manhãs da Lagoa</title>
   </programme>
-  <programme start="20270101130000 +0000" stop="20270101200000 +0000" channel="radioalvor">
-    <title lang="pt">Tardes da Alvor</title>
+  <programme start="20270108130000 +0000" stop="20270108200000 +0000" channel="radiolagoa">
+    <title lang="pt">Tardes da Lagoa</title>
   </programme>
-  <programme start="20270101200000 +0000" stop="20270101235900 +0000" channel="radioalvor">
-    <title lang="pt">Noites da Alvor</title>
+  <programme start="20270108200000 +0000" stop="20270109000000 +0000" channel="radiolagoa">
+    <title lang="pt">Noite</title>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102070000 +0000" channel="radioalvor">
     <title lang="pt">Madrugada Alvor</title>
@@ -1681,632 +1096,17 @@
   <programme start="20270107200000 +0000" stop="20270107235900 +0000" channel="radioalvor">
     <title lang="pt">Noites da Alvor</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Internacionais</title>
+  <programme start="20270108000000 +0000" stop="20270108070000 +0000" channel="radioalvor">
+    <title lang="pt">Madrugada Alvor</title>
   </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Internacionais</title>
+  <programme start="20270108070000 +0000" stop="20270108130000 +0000" channel="radioalvor">
+    <title lang="pt">Manhãs da Alvor</title>
   </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Disco</title>
+  <programme start="20270108130000 +0000" stop="20270108200000 +0000" channel="radioalvor">
+    <title lang="pt">Tardes da Alvor</title>
   </programme>
-  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Disco</title>
-  </programme>
-  <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101090400 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101090400 +0000" stop="20270101090500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Renascença</title>
-  </programme>
-  <programme start="20270101090500 +0000" stop="20270101100000 +0000" channel="radioguadiana">
-    <title lang="pt">Cantinho do Fado</title>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs da Guadiana</title>
-  </programme>
-  <programme start="20270101110000 +0000" stop="20270101120400 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs da Guadiana</title>
-  </programme>
-  <programme start="20270101120400 +0000" stop="20270101120500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101120500 +0000" stop="20270101130400 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101130400 +0000" stop="20270101130500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Renascença</title>
-  </programme>
-  <programme start="20270101130500 +0000" stop="20270101140000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="radioguadiana">
-    <title lang="pt">Clube MegaHertz</title>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101160600 +0000" channel="radioguadiana">
-    <title lang="pt">Clube MegaHertz</title>
-  </programme>
-  <programme start="20270101160600 +0000" stop="20270101160700 +0000" channel="radioguadiana">
-    <title lang="pt">News Flash</title>
-  </programme>
-  <programme start="20270101160700 +0000" stop="20270101170000 +0000" channel="radioguadiana">
-    <title lang="pt">Planeta Alegria</title>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101180400 +0000" channel="radioguadiana">
-    <title lang="pt">Super Kizomba</title>
-  </programme>
-  <programme start="20270101180400 +0000" stop="20270101180500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101180500 +0000" stop="20270101190500 +0000" channel="radioguadiana">
-    <title lang="pt">Tardes Populares</title>
-  </programme>
-  <programme start="20270101190500 +0000" stop="20270101200000 +0000" channel="radioguadiana">
-    <title lang="pt">Telefone Musical</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210400 +0000" channel="radioguadiana">
-    <title lang="pt">Telefone Musical</title>
-  </programme>
-  <programme start="20270101210400 +0000" stop="20270101210500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101210500 +0000" stop="20270101220000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos Anos 80</title>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos Anos 80</title>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Latinos       Terça-Feira</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Disco</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Disco</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos</title>
-  </programme>
-  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos</title>
-  </programme>
-  <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101090400 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101090400 +0000" stop="20270101090500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Renascença</title>
-  </programme>
-  <programme start="20270101090500 +0000" stop="20270101100000 +0000" channel="radioguadiana">
-    <title lang="pt">Cantinho do Fado</title>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs da Guadiana</title>
-  </programme>
-  <programme start="20270101110000 +0000" stop="20270101120400 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs da Guadiana</title>
-  </programme>
-  <programme start="20270101120400 +0000" stop="20270101120500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101120500 +0000" stop="20270101130400 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101130400 +0000" stop="20270101130500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Renascença</title>
-  </programme>
-  <programme start="20270101130500 +0000" stop="20270101140000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101160600 +0000" channel="radioguadiana">
-    <title lang="pt">– Êxitos</title>
-  </programme>
-  <programme start="20270101160600 +0000" stop="20270101160700 +0000" channel="radioguadiana">
-    <title lang="pt">News Flash</title>
-  </programme>
-  <programme start="20270101160700 +0000" stop="20270101170000 +0000" channel="radioguadiana">
-    <title lang="pt">Planeta Alegria</title>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101180400 +0000" channel="radioguadiana">
-    <title lang="pt">Super Kizomba</title>
-  </programme>
-  <programme start="20270101180400 +0000" stop="20270101180500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101180500 +0000" stop="20270101190500 +0000" channel="radioguadiana">
-    <title lang="pt">Tardes Populares</title>
-  </programme>
-  <programme start="20270101190500 +0000" stop="20270101200000 +0000" channel="radioguadiana">
-    <title lang="pt">Telefone Musical</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210400 +0000" channel="radioguadiana">
-    <title lang="pt">Telefone Musical</title>
-  </programme>
-  <programme start="20270101210400 +0000" stop="20270101210500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101210500 +0000" stop="20270101220000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos Anos 80</title>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos Anos 80</title>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Latinos     Quarta-Feira</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Internacionais</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Internacionais</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Disco</title>
-  </programme>
-  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Disco</title>
-  </programme>
-  <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101090400 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101090400 +0000" stop="20270101090500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Renascença</title>
-  </programme>
-  <programme start="20270101090500 +0000" stop="20270101100000 +0000" channel="radioguadiana">
-    <title lang="pt">Cantinho do Fado</title>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs da Guadiana</title>
-  </programme>
-  <programme start="20270101110000 +0000" stop="20270101120400 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs da Guadiana</title>
-  </programme>
-  <programme start="20270101120400 +0000" stop="20270101120500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101120500 +0000" stop="20270101130400 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101130400 +0000" stop="20270101130500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Renascença</title>
-  </programme>
-  <programme start="20270101130500 +0000" stop="20270101140000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101160600 +0000" channel="radioguadiana">
-    <title lang="pt">– Êxitos</title>
-  </programme>
-  <programme start="20270101160600 +0000" stop="20270101160700 +0000" channel="radioguadiana">
-    <title lang="pt">News Flash</title>
-  </programme>
-  <programme start="20270101160700 +0000" stop="20270101170000 +0000" channel="radioguadiana">
-    <title lang="pt">Planeta Alegria</title>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101180400 +0000" channel="radioguadiana">
-    <title lang="pt">Super Kizomba</title>
-  </programme>
-  <programme start="20270101180400 +0000" stop="20270101180500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101180500 +0000" stop="20270101190500 +0000" channel="radioguadiana">
-    <title lang="pt">Tardes Populares</title>
-  </programme>
-  <programme start="20270101190500 +0000" stop="20270101200000 +0000" channel="radioguadiana">
-    <title lang="pt">Telefone Musical</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210400 +0000" channel="radioguadiana">
-    <title lang="pt">Telefone Musical</title>
-  </programme>
-  <programme start="20270101210400 +0000" stop="20270101210500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101210500 +0000" stop="20270101220000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos Anos 80</title>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos Anos 80</title>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Latinos Quinta-Feira</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Disco</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Internacionais</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Internacionais</title>
-  </programme>
-  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Internacionais</title>
-  </programme>
-  <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101090400 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101090400 +0000" stop="20270101090500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Renascença</title>
-  </programme>
-  <programme start="20270101090500 +0000" stop="20270101100000 +0000" channel="radioguadiana">
-    <title lang="pt">Cantinho do Fado</title>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs da Guadiana</title>
-  </programme>
-  <programme start="20270101110000 +0000" stop="20270101120400 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs da Guadiana</title>
-  </programme>
-  <programme start="20270101120400 +0000" stop="20270101120500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101120500 +0000" stop="20270101130400 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101130400 +0000" stop="20270101130500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Renascença</title>
-  </programme>
-  <programme start="20270101130500 +0000" stop="20270101140000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101160600 +0000" channel="radioguadiana">
-    <title lang="pt">– Êxitos</title>
-  </programme>
-  <programme start="20270101160600 +0000" stop="20270101160700 +0000" channel="radioguadiana">
-    <title lang="pt">News Flash</title>
-  </programme>
-  <programme start="20270101160700 +0000" stop="20270101170000 +0000" channel="radioguadiana">
-    <title lang="pt">Planeta Alegria</title>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101180400 +0000" channel="radioguadiana">
-    <title lang="pt">Super Kizomba</title>
-  </programme>
-  <programme start="20270101180400 +0000" stop="20270101180500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101180500 +0000" stop="20270101190500 +0000" channel="radioguadiana">
-    <title lang="pt">Tardes Populares</title>
-  </programme>
-  <programme start="20270101190500 +0000" stop="20270101200000 +0000" channel="radioguadiana">
-    <title lang="pt">Telefone Musical</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210400 +0000" channel="radioguadiana">
-    <title lang="pt">Telefone Musical</title>
-  </programme>
-  <programme start="20270101210400 +0000" stop="20270101210500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101210500 +0000" stop="20270101220000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos Anos 80</title>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos Anos 80</title>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Latinos Sexta-Feira</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Internacionais</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Internacionais</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="radioguadiana">
-    <title lang="pt">Kontroller Project</title>
-  </programme>
-  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Disco</title>
-  </programme>
-  <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101090400 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101090400 +0000" stop="20270101090500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Renascença</title>
-  </programme>
-  <programme start="20270101090500 +0000" stop="20270101100000 +0000" channel="radioguadiana">
-    <title lang="pt">Cantinho do Fado</title>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="radioguadiana">
-    <title lang="pt">Legendado em PT</title>
-  </programme>
-  <programme start="20270101110000 +0000" stop="20270101120400 +0000" channel="radioguadiana">
-    <title lang="pt">Legendado em PT</title>
-  </programme>
-  <programme start="20270101120400 +0000" stop="20270101120500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101120500 +0000" stop="20270101130400 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101130400 +0000" stop="20270101130500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Renascença</title>
-  </programme>
-  <programme start="20270101130500 +0000" stop="20270101140000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101160600 +0000" channel="radioguadiana">
-    <title lang="pt">– Êxitos</title>
-  </programme>
-  <programme start="20270101160600 +0000" stop="20270101160700 +0000" channel="radioguadiana">
-    <title lang="pt">News Flash</title>
-  </programme>
-  <programme start="20270101160700 +0000" stop="20270101170000 +0000" channel="radioguadiana">
-    <title lang="pt">Planeta Alegria</title>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101180400 +0000" channel="radioguadiana">
-    <title lang="pt">Super Kizomba</title>
-  </programme>
-  <programme start="20270101180400 +0000" stop="20270101180500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101180500 +0000" stop="20270101190500 +0000" channel="radioguadiana">
-    <title lang="pt">Tardes Populares</title>
-  </programme>
-  <programme start="20270101190500 +0000" stop="20270101200000 +0000" channel="radioguadiana">
-    <title lang="pt">Telefone Musical</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210400 +0000" channel="radioguadiana">
-    <title lang="pt">Telefone Musical</title>
-  </programme>
-  <programme start="20270101210400 +0000" stop="20270101210500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101210500 +0000" stop="20270101220000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos Anos 80</title>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos Anos 80</title>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Latinos Sábado</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Music</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Music</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Music</title>
-  </programme>
-  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Music</title>
-  </programme>
-  <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101090400 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101090400 +0000" stop="20270101090500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101090500 +0000" stop="20270101100000 +0000" channel="radioguadiana">
-    <title lang="pt">Cantinho do Fado</title>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101110000 +0000" stop="20270101120400 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101120400 +0000" stop="20270101120500 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101120500 +0000" stop="20270101130400 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101130400 +0000" stop="20270101130500 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101130500 +0000" stop="20270101140000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="radioguadiana">
-    <title lang="pt">Euro Êxitos</title>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101160600 +0000" channel="radioguadiana">
-    <title lang="pt">Euro Êxitos</title>
-  </programme>
-  <programme start="20270101160600 +0000" stop="20270101160700 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101160700 +0000" stop="20270101170000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101180400 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101180400 +0000" stop="20270101180500 +0000" channel="radioguadiana">
-    <title lang="pt">– Sucessos</title>
-  </programme>
-  <programme start="20270101180500 +0000" stop="20270101190500 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos</title>
-  </programme>
-  <programme start="20270101190500 +0000" stop="20270101200000 +0000" channel="radioguadiana">
-    <title lang="pt">Via Satélite</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210400 +0000" channel="radioguadiana">
-    <title lang="pt">Via Satélite</title>
-  </programme>
-  <programme start="20270101210400 +0000" stop="20270101210500 +0000" channel="radioguadiana">
-    <title lang="pt">África Amiga</title>
-  </programme>
-  <programme start="20270101210500 +0000" stop="20270101220000 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos anos 80</title>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Latinos   Domingo</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Play</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Disco</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="radioguadiana">
-    <title lang="pt">Dance Disco</title>
-  </programme>
-  <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Internacionais</title>
-  </programme>
-  <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Internacionais</title>
-  </programme>
-  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop Português</title>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101090400 +0000" channel="radioguadiana">
-    <title lang="pt">Emaús</title>
-  </programme>
-  <programme start="20270101090400 +0000" stop="20270101090500 +0000" channel="radioguadiana">
-    <title lang="pt">Manhãs Populares</title>
-  </programme>
-  <programme start="20270101090500 +0000" stop="20270101100000 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="radioguadiana">
-    <title lang="pt">Cantinho do Fado</title>
-  </programme>
-  <programme start="20270101110000 +0000" stop="20270101120400 +0000" channel="radioguadiana">
-    <title lang="pt">Euro Êxitos</title>
-  </programme>
-  <programme start="20270101120400 +0000" stop="20270101120500 +0000" channel="radioguadiana">
-    <title lang="pt">Euro Êxitos</title>
-  </programme>
-  <programme start="20270101120500 +0000" stop="20270101130400 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101130400 +0000" stop="20270101130500 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101130500 +0000" stop="20270101140000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="radioguadiana">
-    <title lang="pt">Êxitos</title>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101160600 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101160600 +0000" stop="20270101160700 +0000" channel="radioguadiana">
-    <title lang="pt">Pop 40 Mundo</title>
-  </programme>
-  <programme start="20270101160700 +0000" stop="20270101170000 +0000" channel="radioguadiana">
-    <title lang="pt">Pop 40 Mundo</title>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101180400 +0000" channel="radioguadiana">
-    <title lang="pt">Pop 40 Mundo</title>
-  </programme>
-  <programme start="20270101180400 +0000" stop="20270101180500 +0000" channel="radioguadiana">
-    <title lang="pt">Pop 40 Mundo</title>
-  </programme>
-  <programme start="20270101180500 +0000" stop="20270101190500 +0000" channel="radioguadiana">
-    <title lang="pt">Entardecer na Praia</title>
-  </programme>
-  <programme start="20270101190500 +0000" stop="20270101200000 +0000" channel="radioguadiana">
-    <title lang="pt">Entardecer na Praia</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210400 +0000" channel="radioguadiana">
-    <title lang="pt">Super Kizomba</title>
-  </programme>
-  <programme start="20270101210400 +0000" stop="20270101210500 +0000" channel="radioguadiana">
-    <title lang="pt">Notícias Locais</title>
-  </programme>
-  <programme start="20270101210500 +0000" stop="20270101220000 +0000" channel="radioguadiana">
-    <title lang="pt">Regresso aos anos 80</title>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101235900 +0000" channel="radioguadiana">
-    <title lang="pt">Sucessos Latinos</title>
+  <programme start="20270108200000 +0000" stop="20270108235900 +0000" channel="radioalvor">
+    <title lang="pt">Noites da Alvor</title>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="radioguadiana">
     <title lang="pt">Sucessos Internacionais</title>
@@ -6070,17 +4870,632 @@
   <programme start="20270107220000 +0000" stop="20270107235900 +0000" channel="radioguadiana">
     <title lang="pt">Sucessos Latinos</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101070000 +0000" channel="radiototalfm">
-    <title lang="pt">Madrugada Total</title>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Internacionais</title>
   </programme>
-  <programme start="20270101070000 +0000" stop="20270101130000 +0000" channel="radiototalfm">
-    <title lang="pt">Manhãs Total FM</title>
+  <programme start="20270108010000 +0000" stop="20270108020000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Internacionais</title>
   </programme>
-  <programme start="20270101130000 +0000" stop="20270101200000 +0000" channel="radiototalfm">
-    <title lang="pt">Tardes Total FM</title>
+  <programme start="20270108020000 +0000" stop="20270108030000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Disco</title>
   </programme>
-  <programme start="20270101200000 +0000" stop="20270101235900 +0000" channel="radiototalfm">
-    <title lang="pt">Noite Total</title>
+  <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Disco</title>
+  </programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108050000 +0000" stop="20270108060000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108060000 +0000" stop="20270108070000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108070000 +0000" stop="20270108080000 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108080000 +0000" stop="20270108090400 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108090400 +0000" stop="20270108090500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Renascença</title>
+  </programme>
+  <programme start="20270108090500 +0000" stop="20270108100000 +0000" channel="radioguadiana">
+    <title lang="pt">Cantinho do Fado</title>
+  </programme>
+  <programme start="20270108100000 +0000" stop="20270108110000 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs da Guadiana</title>
+  </programme>
+  <programme start="20270108110000 +0000" stop="20270108120400 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs da Guadiana</title>
+  </programme>
+  <programme start="20270108120400 +0000" stop="20270108120500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108120500 +0000" stop="20270108130400 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108130400 +0000" stop="20270108130500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Renascença</title>
+  </programme>
+  <programme start="20270108130500 +0000" stop="20270108140000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108140000 +0000" stop="20270108150000 +0000" channel="radioguadiana">
+    <title lang="pt">Clube MegaHertz</title>
+  </programme>
+  <programme start="20270108150000 +0000" stop="20270108160600 +0000" channel="radioguadiana">
+    <title lang="pt">Clube MegaHertz</title>
+  </programme>
+  <programme start="20270108160600 +0000" stop="20270108160700 +0000" channel="radioguadiana">
+    <title lang="pt">News Flash</title>
+  </programme>
+  <programme start="20270108160700 +0000" stop="20270108170000 +0000" channel="radioguadiana">
+    <title lang="pt">Planeta Alegria</title>
+  </programme>
+  <programme start="20270108170000 +0000" stop="20270108180400 +0000" channel="radioguadiana">
+    <title lang="pt">Super Kizomba</title>
+  </programme>
+  <programme start="20270108180400 +0000" stop="20270108180500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108180500 +0000" stop="20270108190500 +0000" channel="radioguadiana">
+    <title lang="pt">Tardes Populares</title>
+  </programme>
+  <programme start="20270108190500 +0000" stop="20270108200000 +0000" channel="radioguadiana">
+    <title lang="pt">Telefone Musical</title>
+  </programme>
+  <programme start="20270108200000 +0000" stop="20270108210400 +0000" channel="radioguadiana">
+    <title lang="pt">Telefone Musical</title>
+  </programme>
+  <programme start="20270108210400 +0000" stop="20270108210500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108210500 +0000" stop="20270108220000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos Anos 80</title>
+  </programme>
+  <programme start="20270108220000 +0000" stop="20270108230000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos Anos 80</title>
+  </programme>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Latinos       Terça-Feira</title>
+  </programme>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Disco</title>
+  </programme>
+  <programme start="20270108010000 +0000" stop="20270108020000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Disco</title>
+  </programme>
+  <programme start="20270108020000 +0000" stop="20270108030000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos</title>
+  </programme>
+  <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos</title>
+  </programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108050000 +0000" stop="20270108060000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108060000 +0000" stop="20270108070000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108070000 +0000" stop="20270108080000 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108080000 +0000" stop="20270108090400 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108090400 +0000" stop="20270108090500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Renascença</title>
+  </programme>
+  <programme start="20270108090500 +0000" stop="20270108100000 +0000" channel="radioguadiana">
+    <title lang="pt">Cantinho do Fado</title>
+  </programme>
+  <programme start="20270108100000 +0000" stop="20270108110000 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs da Guadiana</title>
+  </programme>
+  <programme start="20270108110000 +0000" stop="20270108120400 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs da Guadiana</title>
+  </programme>
+  <programme start="20270108120400 +0000" stop="20270108120500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108120500 +0000" stop="20270108130400 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108130400 +0000" stop="20270108130500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Renascença</title>
+  </programme>
+  <programme start="20270108130500 +0000" stop="20270108140000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108140000 +0000" stop="20270108150000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108150000 +0000" stop="20270108160600 +0000" channel="radioguadiana">
+    <title lang="pt">– Êxitos</title>
+  </programme>
+  <programme start="20270108160600 +0000" stop="20270108160700 +0000" channel="radioguadiana">
+    <title lang="pt">News Flash</title>
+  </programme>
+  <programme start="20270108160700 +0000" stop="20270108170000 +0000" channel="radioguadiana">
+    <title lang="pt">Planeta Alegria</title>
+  </programme>
+  <programme start="20270108170000 +0000" stop="20270108180400 +0000" channel="radioguadiana">
+    <title lang="pt">Super Kizomba</title>
+  </programme>
+  <programme start="20270108180400 +0000" stop="20270108180500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108180500 +0000" stop="20270108190500 +0000" channel="radioguadiana">
+    <title lang="pt">Tardes Populares</title>
+  </programme>
+  <programme start="20270108190500 +0000" stop="20270108200000 +0000" channel="radioguadiana">
+    <title lang="pt">Telefone Musical</title>
+  </programme>
+  <programme start="20270108200000 +0000" stop="20270108210400 +0000" channel="radioguadiana">
+    <title lang="pt">Telefone Musical</title>
+  </programme>
+  <programme start="20270108210400 +0000" stop="20270108210500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108210500 +0000" stop="20270108220000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos Anos 80</title>
+  </programme>
+  <programme start="20270108220000 +0000" stop="20270108230000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos Anos 80</title>
+  </programme>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Latinos     Quarta-Feira</title>
+  </programme>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Internacionais</title>
+  </programme>
+  <programme start="20270108010000 +0000" stop="20270108020000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Internacionais</title>
+  </programme>
+  <programme start="20270108020000 +0000" stop="20270108030000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Disco</title>
+  </programme>
+  <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Disco</title>
+  </programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108050000 +0000" stop="20270108060000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108060000 +0000" stop="20270108070000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108070000 +0000" stop="20270108080000 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108080000 +0000" stop="20270108090400 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108090400 +0000" stop="20270108090500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Renascença</title>
+  </programme>
+  <programme start="20270108090500 +0000" stop="20270108100000 +0000" channel="radioguadiana">
+    <title lang="pt">Cantinho do Fado</title>
+  </programme>
+  <programme start="20270108100000 +0000" stop="20270108110000 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs da Guadiana</title>
+  </programme>
+  <programme start="20270108110000 +0000" stop="20270108120400 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs da Guadiana</title>
+  </programme>
+  <programme start="20270108120400 +0000" stop="20270108120500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108120500 +0000" stop="20270108130400 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108130400 +0000" stop="20270108130500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Renascença</title>
+  </programme>
+  <programme start="20270108130500 +0000" stop="20270108140000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108140000 +0000" stop="20270108150000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108150000 +0000" stop="20270108160600 +0000" channel="radioguadiana">
+    <title lang="pt">– Êxitos</title>
+  </programme>
+  <programme start="20270108160600 +0000" stop="20270108160700 +0000" channel="radioguadiana">
+    <title lang="pt">News Flash</title>
+  </programme>
+  <programme start="20270108160700 +0000" stop="20270108170000 +0000" channel="radioguadiana">
+    <title lang="pt">Planeta Alegria</title>
+  </programme>
+  <programme start="20270108170000 +0000" stop="20270108180400 +0000" channel="radioguadiana">
+    <title lang="pt">Super Kizomba</title>
+  </programme>
+  <programme start="20270108180400 +0000" stop="20270108180500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108180500 +0000" stop="20270108190500 +0000" channel="radioguadiana">
+    <title lang="pt">Tardes Populares</title>
+  </programme>
+  <programme start="20270108190500 +0000" stop="20270108200000 +0000" channel="radioguadiana">
+    <title lang="pt">Telefone Musical</title>
+  </programme>
+  <programme start="20270108200000 +0000" stop="20270108210400 +0000" channel="radioguadiana">
+    <title lang="pt">Telefone Musical</title>
+  </programme>
+  <programme start="20270108210400 +0000" stop="20270108210500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108210500 +0000" stop="20270108220000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos Anos 80</title>
+  </programme>
+  <programme start="20270108220000 +0000" stop="20270108230000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos Anos 80</title>
+  </programme>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Latinos Quinta-Feira</title>
+  </programme>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Disco</title>
+  </programme>
+  <programme start="20270108010000 +0000" stop="20270108020000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Internacionais</title>
+  </programme>
+  <programme start="20270108020000 +0000" stop="20270108030000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Internacionais</title>
+  </programme>
+  <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Internacionais</title>
+  </programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108050000 +0000" stop="20270108060000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108060000 +0000" stop="20270108070000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108070000 +0000" stop="20270108080000 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108080000 +0000" stop="20270108090400 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108090400 +0000" stop="20270108090500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Renascença</title>
+  </programme>
+  <programme start="20270108090500 +0000" stop="20270108100000 +0000" channel="radioguadiana">
+    <title lang="pt">Cantinho do Fado</title>
+  </programme>
+  <programme start="20270108100000 +0000" stop="20270108110000 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs da Guadiana</title>
+  </programme>
+  <programme start="20270108110000 +0000" stop="20270108120400 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs da Guadiana</title>
+  </programme>
+  <programme start="20270108120400 +0000" stop="20270108120500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108120500 +0000" stop="20270108130400 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108130400 +0000" stop="20270108130500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Renascença</title>
+  </programme>
+  <programme start="20270108130500 +0000" stop="20270108140000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108140000 +0000" stop="20270108150000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108150000 +0000" stop="20270108160600 +0000" channel="radioguadiana">
+    <title lang="pt">– Êxitos</title>
+  </programme>
+  <programme start="20270108160600 +0000" stop="20270108160700 +0000" channel="radioguadiana">
+    <title lang="pt">News Flash</title>
+  </programme>
+  <programme start="20270108160700 +0000" stop="20270108170000 +0000" channel="radioguadiana">
+    <title lang="pt">Planeta Alegria</title>
+  </programme>
+  <programme start="20270108170000 +0000" stop="20270108180400 +0000" channel="radioguadiana">
+    <title lang="pt">Super Kizomba</title>
+  </programme>
+  <programme start="20270108180400 +0000" stop="20270108180500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108180500 +0000" stop="20270108190500 +0000" channel="radioguadiana">
+    <title lang="pt">Tardes Populares</title>
+  </programme>
+  <programme start="20270108190500 +0000" stop="20270108200000 +0000" channel="radioguadiana">
+    <title lang="pt">Telefone Musical</title>
+  </programme>
+  <programme start="20270108200000 +0000" stop="20270108210400 +0000" channel="radioguadiana">
+    <title lang="pt">Telefone Musical</title>
+  </programme>
+  <programme start="20270108210400 +0000" stop="20270108210500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108210500 +0000" stop="20270108220000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos Anos 80</title>
+  </programme>
+  <programme start="20270108220000 +0000" stop="20270108230000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos Anos 80</title>
+  </programme>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Latinos Sexta-Feira</title>
+  </programme>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Internacionais</title>
+  </programme>
+  <programme start="20270108010000 +0000" stop="20270108020000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Internacionais</title>
+  </programme>
+  <programme start="20270108020000 +0000" stop="20270108030000 +0000" channel="radioguadiana">
+    <title lang="pt">Kontroller Project</title>
+  </programme>
+  <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Disco</title>
+  </programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108050000 +0000" stop="20270108060000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108060000 +0000" stop="20270108070000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108070000 +0000" stop="20270108080000 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108080000 +0000" stop="20270108090400 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108090400 +0000" stop="20270108090500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Renascença</title>
+  </programme>
+  <programme start="20270108090500 +0000" stop="20270108100000 +0000" channel="radioguadiana">
+    <title lang="pt">Cantinho do Fado</title>
+  </programme>
+  <programme start="20270108100000 +0000" stop="20270108110000 +0000" channel="radioguadiana">
+    <title lang="pt">Legendado em PT</title>
+  </programme>
+  <programme start="20270108110000 +0000" stop="20270108120400 +0000" channel="radioguadiana">
+    <title lang="pt">Legendado em PT</title>
+  </programme>
+  <programme start="20270108120400 +0000" stop="20270108120500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108120500 +0000" stop="20270108130400 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108130400 +0000" stop="20270108130500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Renascença</title>
+  </programme>
+  <programme start="20270108130500 +0000" stop="20270108140000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108140000 +0000" stop="20270108150000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108150000 +0000" stop="20270108160600 +0000" channel="radioguadiana">
+    <title lang="pt">– Êxitos</title>
+  </programme>
+  <programme start="20270108160600 +0000" stop="20270108160700 +0000" channel="radioguadiana">
+    <title lang="pt">News Flash</title>
+  </programme>
+  <programme start="20270108160700 +0000" stop="20270108170000 +0000" channel="radioguadiana">
+    <title lang="pt">Planeta Alegria</title>
+  </programme>
+  <programme start="20270108170000 +0000" stop="20270108180400 +0000" channel="radioguadiana">
+    <title lang="pt">Super Kizomba</title>
+  </programme>
+  <programme start="20270108180400 +0000" stop="20270108180500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108180500 +0000" stop="20270108190500 +0000" channel="radioguadiana">
+    <title lang="pt">Tardes Populares</title>
+  </programme>
+  <programme start="20270108190500 +0000" stop="20270108200000 +0000" channel="radioguadiana">
+    <title lang="pt">Telefone Musical</title>
+  </programme>
+  <programme start="20270108200000 +0000" stop="20270108210400 +0000" channel="radioguadiana">
+    <title lang="pt">Telefone Musical</title>
+  </programme>
+  <programme start="20270108210400 +0000" stop="20270108210500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108210500 +0000" stop="20270108220000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos Anos 80</title>
+  </programme>
+  <programme start="20270108220000 +0000" stop="20270108230000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos Anos 80</title>
+  </programme>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Latinos Sábado</title>
+  </programme>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Music</title>
+  </programme>
+  <programme start="20270108010000 +0000" stop="20270108020000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Music</title>
+  </programme>
+  <programme start="20270108020000 +0000" stop="20270108030000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Music</title>
+  </programme>
+  <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Music</title>
+  </programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108050000 +0000" stop="20270108060000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108060000 +0000" stop="20270108070000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108070000 +0000" stop="20270108080000 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108080000 +0000" stop="20270108090400 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108090400 +0000" stop="20270108090500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108090500 +0000" stop="20270108100000 +0000" channel="radioguadiana">
+    <title lang="pt">Cantinho do Fado</title>
+  </programme>
+  <programme start="20270108100000 +0000" stop="20270108110000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108110000 +0000" stop="20270108120400 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108120400 +0000" stop="20270108120500 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108120500 +0000" stop="20270108130400 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108130400 +0000" stop="20270108130500 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108130500 +0000" stop="20270108140000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108140000 +0000" stop="20270108150000 +0000" channel="radioguadiana">
+    <title lang="pt">Euro Êxitos</title>
+  </programme>
+  <programme start="20270108150000 +0000" stop="20270108160600 +0000" channel="radioguadiana">
+    <title lang="pt">Euro Êxitos</title>
+  </programme>
+  <programme start="20270108160600 +0000" stop="20270108160700 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108160700 +0000" stop="20270108170000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108170000 +0000" stop="20270108180400 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108180400 +0000" stop="20270108180500 +0000" channel="radioguadiana">
+    <title lang="pt">– Sucessos</title>
+  </programme>
+  <programme start="20270108180500 +0000" stop="20270108190500 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos</title>
+  </programme>
+  <programme start="20270108190500 +0000" stop="20270108200000 +0000" channel="radioguadiana">
+    <title lang="pt">Via Satélite</title>
+  </programme>
+  <programme start="20270108200000 +0000" stop="20270108210400 +0000" channel="radioguadiana">
+    <title lang="pt">Via Satélite</title>
+  </programme>
+  <programme start="20270108210400 +0000" stop="20270108210500 +0000" channel="radioguadiana">
+    <title lang="pt">África Amiga</title>
+  </programme>
+  <programme start="20270108210500 +0000" stop="20270108220000 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108220000 +0000" stop="20270108230000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos anos 80</title>
+  </programme>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Latinos   Domingo</title>
+  </programme>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Play</title>
+  </programme>
+  <programme start="20270108010000 +0000" stop="20270108020000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Disco</title>
+  </programme>
+  <programme start="20270108020000 +0000" stop="20270108030000 +0000" channel="radioguadiana">
+    <title lang="pt">Dance Disco</title>
+  </programme>
+  <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Internacionais</title>
+  </programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Internacionais</title>
+  </programme>
+  <programme start="20270108050000 +0000" stop="20270108060000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108060000 +0000" stop="20270108070000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop Português</title>
+  </programme>
+  <programme start="20270108070000 +0000" stop="20270108080000 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108080000 +0000" stop="20270108090400 +0000" channel="radioguadiana">
+    <title lang="pt">Emaús</title>
+  </programme>
+  <programme start="20270108090400 +0000" stop="20270108090500 +0000" channel="radioguadiana">
+    <title lang="pt">Manhãs Populares</title>
+  </programme>
+  <programme start="20270108090500 +0000" stop="20270108100000 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108100000 +0000" stop="20270108110000 +0000" channel="radioguadiana">
+    <title lang="pt">Cantinho do Fado</title>
+  </programme>
+  <programme start="20270108110000 +0000" stop="20270108120400 +0000" channel="radioguadiana">
+    <title lang="pt">Euro Êxitos</title>
+  </programme>
+  <programme start="20270108120400 +0000" stop="20270108120500 +0000" channel="radioguadiana">
+    <title lang="pt">Euro Êxitos</title>
+  </programme>
+  <programme start="20270108120500 +0000" stop="20270108130400 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108130400 +0000" stop="20270108130500 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108130500 +0000" stop="20270108140000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108140000 +0000" stop="20270108150000 +0000" channel="radioguadiana">
+    <title lang="pt">Êxitos</title>
+  </programme>
+  <programme start="20270108150000 +0000" stop="20270108160600 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108160600 +0000" stop="20270108160700 +0000" channel="radioguadiana">
+    <title lang="pt">Pop 40 Mundo</title>
+  </programme>
+  <programme start="20270108160700 +0000" stop="20270108170000 +0000" channel="radioguadiana">
+    <title lang="pt">Pop 40 Mundo</title>
+  </programme>
+  <programme start="20270108170000 +0000" stop="20270108180400 +0000" channel="radioguadiana">
+    <title lang="pt">Pop 40 Mundo</title>
+  </programme>
+  <programme start="20270108180400 +0000" stop="20270108180500 +0000" channel="radioguadiana">
+    <title lang="pt">Pop 40 Mundo</title>
+  </programme>
+  <programme start="20270108180500 +0000" stop="20270108190500 +0000" channel="radioguadiana">
+    <title lang="pt">Entardecer na Praia</title>
+  </programme>
+  <programme start="20270108190500 +0000" stop="20270108200000 +0000" channel="radioguadiana">
+    <title lang="pt">Entardecer na Praia</title>
+  </programme>
+  <programme start="20270108200000 +0000" stop="20270108210400 +0000" channel="radioguadiana">
+    <title lang="pt">Super Kizomba</title>
+  </programme>
+  <programme start="20270108210400 +0000" stop="20270108210500 +0000" channel="radioguadiana">
+    <title lang="pt">Notícias Locais</title>
+  </programme>
+  <programme start="20270108210500 +0000" stop="20270108220000 +0000" channel="radioguadiana">
+    <title lang="pt">Regresso aos anos 80</title>
+  </programme>
+  <programme start="20270108220000 +0000" stop="20270108235900 +0000" channel="radioguadiana">
+    <title lang="pt">Sucessos Latinos</title>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102070000 +0000" channel="radiototalfm">
     <title lang="pt">Madrugada Total</title>
@@ -6154,17 +5569,17 @@
   <programme start="20270107200000 +0000" stop="20270107235900 +0000" channel="radiototalfm">
     <title lang="pt">Noite Total</title>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101070000 +0000" channel="radiovicentina">
-    <title lang="pt">Madrugada Vicentina</title>
+  <programme start="20270108000000 +0000" stop="20270108070000 +0000" channel="radiototalfm">
+    <title lang="pt">Madrugada Total</title>
   </programme>
-  <programme start="20270101070000 +0000" stop="20270101130000 +0000" channel="radiovicentina">
-    <title lang="pt">Manhãs Vicentina FM</title>
+  <programme start="20270108070000 +0000" stop="20270108130000 +0000" channel="radiototalfm">
+    <title lang="pt">Manhãs Total FM</title>
   </programme>
-  <programme start="20270101130000 +0000" stop="20270101200000 +0000" channel="radiovicentina">
-    <title lang="pt">Tardes Vicentina</title>
+  <programme start="20270108130000 +0000" stop="20270108200000 +0000" channel="radiototalfm">
+    <title lang="pt">Tardes Total FM</title>
   </programme>
-  <programme start="20270101200000 +0000" stop="20270101235900 +0000" channel="radiovicentina">
-    <title lang="pt">Noites Vicentina FM</title>
+  <programme start="20270108200000 +0000" stop="20270108235900 +0000" channel="radiototalfm">
+    <title lang="pt">Noite Total</title>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102070000 +0000" channel="radiovicentina">
     <title lang="pt">Madrugada Vicentina</title>
@@ -6236,6 +5651,18 @@
     <title lang="pt">Tardes Vicentina</title>
   </programme>
   <programme start="20270107200000 +0000" stop="20270107235900 +0000" channel="radiovicentina">
+    <title lang="pt">Noites Vicentina FM</title>
+  </programme>
+  <programme start="20270108000000 +0000" stop="20270108070000 +0000" channel="radiovicentina">
+    <title lang="pt">Madrugada Vicentina</title>
+  </programme>
+  <programme start="20270108070000 +0000" stop="20270108130000 +0000" channel="radiovicentina">
+    <title lang="pt">Manhãs Vicentina FM</title>
+  </programme>
+  <programme start="20270108130000 +0000" stop="20270108200000 +0000" channel="radiovicentina">
+    <title lang="pt">Tardes Vicentina</title>
+  </programme>
+  <programme start="20270108200000 +0000" stop="20270108235900 +0000" channel="radiovicentina">
     <title lang="pt">Noites Vicentina FM</title>
   </programme>
 </tv>

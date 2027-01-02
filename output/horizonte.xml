@@ -5,42 +5,6 @@
         <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/radiohorizonte.png"/>
     </channel>
 
-    <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="radiohorizonte">
-        <title lang="pt">Fresh Beats (REP)</title>
-    </programme>
-    <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="radiohorizonte">
-        <title lang="pt">X Radio Show Mayze x Faria</title>
-    </programme>
-    <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="radiohorizonte">
-        <title lang="pt">Cadência Eletrónica</title>
-    </programme>
-    <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="radiohorizonte">
-        <title lang="pt">Soulganster Records</title>
-    </programme>
-    <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="radiohorizonte">
-        <title lang="pt">Cadência Eletrónica (REP)</title>
-    </programme>
-    <programme start="20270101050000 +0000" stop="20270101070000 +0000" channel="radiohorizonte">
-        <title lang="pt">100% Nacional</title>
-    </programme>
-    <programme start="20270101070000 +0000" stop="20270101100000 +0000" channel="radiohorizonte">
-        <title lang="pt">A Linha do Horizonte</title>
-    </programme>
-    <programme start="20270101100000 +0000" stop="20270101130000 +0000" channel="radiohorizonte">
-        <title lang="pt">As Manhãs da Horizonte</title>
-    </programme>
-    <programme start="20270101130000 +0000" stop="20270101200000 +0000" channel="radiohorizonte">
-        <title lang="pt">Horizonte Non Stop</title>
-    </programme>
-    <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="radiohorizonte">
-        <title lang="pt">Soundtrip</title>
-    </programme>
-    <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="radiohorizonte">
-        <title lang="pt">Clubbing</title>
-    </programme>
-    <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="radiohorizonte">
-        <title lang="pt">In Stereo</title>
-    </programme>
     <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="radiohorizonte">
         <title lang="pt">Infinity Radio Show (REP)</title>
     </programme>
@@ -235,5 +199,41 @@
     </programme>
     <programme start="20270107220000 +0000" stop="20270108000000 +0000" channel="radiohorizonte">
         <title lang="pt">Horizonte Dance Factory</title>
+    </programme>
+    <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="radiohorizonte">
+        <title lang="pt">Fresh Beats (REP)</title>
+    </programme>
+    <programme start="20270108010000 +0000" stop="20270108020000 +0000" channel="radiohorizonte">
+        <title lang="pt">X Radio Show Mayze x Faria</title>
+    </programme>
+    <programme start="20270108020000 +0000" stop="20270108030000 +0000" channel="radiohorizonte">
+        <title lang="pt">Cadência Eletrónica</title>
+    </programme>
+    <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="radiohorizonte">
+        <title lang="pt">Soulganster Records</title>
+    </programme>
+    <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="radiohorizonte">
+        <title lang="pt">Cadência Eletrónica (REP)</title>
+    </programme>
+    <programme start="20270108050000 +0000" stop="20270108070000 +0000" channel="radiohorizonte">
+        <title lang="pt">100% Nacional</title>
+    </programme>
+    <programme start="20270108070000 +0000" stop="20270108100000 +0000" channel="radiohorizonte">
+        <title lang="pt">A Linha do Horizonte</title>
+    </programme>
+    <programme start="20270108100000 +0000" stop="20270108130000 +0000" channel="radiohorizonte">
+        <title lang="pt">As Manhãs da Horizonte</title>
+    </programme>
+    <programme start="20270108130000 +0000" stop="20270108200000 +0000" channel="radiohorizonte">
+        <title lang="pt">Horizonte Non Stop</title>
+    </programme>
+    <programme start="20270108200000 +0000" stop="20270108210000 +0000" channel="radiohorizonte">
+        <title lang="pt">Soundtrip</title>
+    </programme>
+    <programme start="20270108210000 +0000" stop="20270108230000 +0000" channel="radiohorizonte">
+        <title lang="pt">Clubbing</title>
+    </programme>
+    <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="radiohorizonte">
+        <title lang="pt">In Stereo</title>
     </programme>
 </tv>

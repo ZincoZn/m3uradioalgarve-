@@ -5,18 +5,6 @@
         <icon src="https://raw.githubusercontent.com/ZincoZn/m3uradioalgarve-/main/logos/radiolagoa.png"/>
     </channel>
 
-    <programme start="20270101000000 +0000" stop="20270101070000 +0000" channel="radiolagoa">
-        <title lang="pt">Madrugada</title>
-    </programme>
-    <programme start="20270101070000 +0000" stop="20270101130000 +0000" channel="radiolagoa">
-        <title lang="pt">Manhãs da Lagoa</title>
-    </programme>
-    <programme start="20270101130000 +0000" stop="20270101200000 +0000" channel="radiolagoa">
-        <title lang="pt">Tardes da Lagoa</title>
-    </programme>
-    <programme start="20270101200000 +0000" stop="20270102000000 +0000" channel="radiolagoa">
-        <title lang="pt">Noite</title>
-    </programme>
     <programme start="20270102000000 +0000" stop="20270102070000 +0000" channel="radiolagoa">
         <title lang="pt">Madrugada</title>
     </programme>
@@ -87,6 +75,18 @@
         <title lang="pt">Tardes da Lagoa</title>
     </programme>
     <programme start="20270107200000 +0000" stop="20270108000000 +0000" channel="radiolagoa">
+        <title lang="pt">Noite</title>
+    </programme>
+    <programme start="20270108000000 +0000" stop="20270108070000 +0000" channel="radiolagoa">
+        <title lang="pt">Madrugada</title>
+    </programme>
+    <programme start="20270108070000 +0000" stop="20270108130000 +0000" channel="radiolagoa">
+        <title lang="pt">Manhãs da Lagoa</title>
+    </programme>
+    <programme start="20270108130000 +0000" stop="20270108200000 +0000" channel="radiolagoa">
+        <title lang="pt">Tardes da Lagoa</title>
+    </programme>
+    <programme start="20270108200000 +0000" stop="20270109000000 +0000" channel="radiolagoa">
         <title lang="pt">Noite</title>
     </programme>
 </tv>
